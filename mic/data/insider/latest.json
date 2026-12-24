@@ -1,9 +1,9 @@
 {
   "version": 35,
-  "generated_at": "2026-12-24T18:15:40Z",
+  "generated_at": "2026-12-24T23:10:19Z",
   "source": "Xoomar Form 4 API (SEC EDGAR-derived) + Yahoo Finance market enrichment",
   "canonical_source": "SEC EDGAR",
-  "provider_updated_at": "2026-12-24T18:15:41.066Z",
+  "provider_updated_at": "2026-12-24T23:10:20.004Z",
   "provider_age_minutes": -0.0,
   "source_scope": "Only Xoomar buy feed rows cross-checked as txCode=P and isOpenMarket=true when ticker history is fetched",
   "filing_timestamp_available": false,
@@ -17,7 +17,7 @@
     "cluster_events": 29,
     "management_cluster_events": 29,
     "high_conviction": 0,
-    "risk_blocked": 54
+    "risk_blocked": 58
   },
   "events": [
     {
@@ -54,7 +54,7 @@
         "sma20": 42.6035,
         "sma50": 43.0958,
         "atr14_pct": 2.7,
-        "avg_dollar_volume_20d": 63497976.89,
+        "avg_dollar_volume_20d": 63499064.38,
         "volume_ratio_20d": 0.47,
         "trend": "neutral",
         "technical_confirmation": "watch",
@@ -113,7 +113,7 @@
             "max": 6
           }
         },
-        "freshness_hours": 66.3,
+        "freshness_hours": 71.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 2,
         "management_cluster_10d": 2,
@@ -160,7 +160,7 @@
         "sma20": 42.6035,
         "sma50": 43.0958,
         "atr14_pct": 2.7,
-        "avg_dollar_volume_20d": 63497976.89,
+        "avg_dollar_volume_20d": 63499064.38,
         "volume_ratio_20d": 0.47,
         "trend": "neutral",
         "technical_confirmation": "watch",
@@ -219,7 +219,7 @@
             "max": 6
           }
         },
-        "freshness_hours": 66.3,
+        "freshness_hours": 71.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 2,
         "management_cluster_10d": 2,
@@ -230,214 +230,6 @@
         ],
         "price_vs_insider_pct": 1.9,
         "verdict": "RİSKLİ / ELE"
-      }
-    },
-    {
-      "id": "xoomar:NAT|HANSSON ALEXANDER|2026-12-21|500000.0000|6.9800",
-      "source_key": "NAT|HANSSON ALEXANDER|2026-12-21|500000.0000|6.9800",
-      "accession": null,
-      "ticker": "NAT",
-      "issuer": "Nordic American Tankers Limited",
-      "issuer_cik": null,
-      "insider": "Hansson Alexander",
-      "insider_cik": "Hansson Alexander",
-      "role": "Director",
-      "officer_title": "Director",
-      "role_points": 8,
-      "is_entity": false,
-      "transaction_date": "2026-12-21",
-      "filed_at": null,
-      "shares": 500000.0,
-      "avg_price": 6.98,
-      "value_usd": 3490000.0,
-      "post_shares": 7000000.0,
-      "prior_shares_est": 6500000.0,
-      "position_increase_pct": 7.69,
-      "new_position": false,
-      "transaction_count": 1,
-      "source_url": "https://xoomar.com/markets/insiders/nat",
-      "sec_url": "https://xoomar.com/markets/insiders/nat",
-      "source_rule": "Xoomar SEC-derived Form 4: txCode=P and isOpenMarket=true",
-      "discovery_source": "Xoomar",
-      "freshness_basis": "transaction_date_proxy",
-      "possible_private_placement": false,
-      "market": {
-        "price": 7.66,
-        "sma20": 6.8425,
-        "sma50": 6.9772,
-        "atr14_pct": 4.45,
-        "avg_dollar_volume_20d": 40933433.18,
-        "volume_ratio_20d": 0.36,
-        "trend": "neutral",
-        "technical_confirmation": "watch",
-        "market_cap": 1622010046.27,
-        "name": "Nordic American Tankers Limited",
-        "spread_pct": 0.131,
-        "short_float_pct": 9.87
-      },
-      "conviction": {
-        "score": 62,
-        "data_completeness_pct": 95,
-        "components": {
-          "insider_role": {
-            "points": 8,
-            "max": 12
-          },
-          "purchase_value": {
-            "points": 13,
-            "max": 15
-          },
-          "position_increase": {
-            "points": 5,
-            "max": 12
-          },
-          "cluster_buying": {
-            "points": 0,
-            "max": 14
-          },
-          "filing_freshness": {
-            "points": 6,
-            "max": 10,
-            "proxy": true
-          },
-          "market_cap": {
-            "points": 7,
-            "max": 7
-          },
-          "dollar_volume": {
-            "points": 7,
-            "max": 8
-          },
-          "spread": {
-            "points": 5,
-            "max": 5
-          },
-          "short_interest": {
-            "points": 5,
-            "max": 5
-          },
-          "trend": {
-            "points": 3,
-            "max": 6
-          },
-          "technical_confirmation": {
-            "points": 3,
-            "max": 6
-          }
-        },
-        "freshness_hours": 90.3,
-        "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
-        "cluster_insiders_10d": 1,
-        "management_cluster_10d": 1,
-        "cluster_value_10d": 3490000.0,
-        "risk_status": "PASS",
-        "risk_flags": [],
-        "price_vs_insider_pct": 9.74,
-        "verdict": "İZLE / TEYİT BEKLE"
-      }
-    },
-    {
-      "id": "xoomar:BORR|TROIM TOR OLAV|2026-12-21|500000.0000|4.9985",
-      "source_key": "BORR|TROIM TOR OLAV|2026-12-21|500000.0000|4.9985",
-      "accession": null,
-      "ticker": "BORR",
-      "issuer": "Borr Drilling Limited",
-      "issuer_cik": null,
-      "insider": "Troim Tor Olav",
-      "insider_cik": "Troim Tor Olav",
-      "role": "Director",
-      "officer_title": "Director",
-      "role_points": 8,
-      "is_entity": false,
-      "transaction_date": "2026-12-21",
-      "filed_at": null,
-      "shares": 500000.0,
-      "avg_price": 4.9985,
-      "value_usd": 2499250.0,
-      "post_shares": 51117808.0,
-      "prior_shares_est": 50617808.0,
-      "position_increase_pct": 0.99,
-      "new_position": false,
-      "transaction_count": 1,
-      "source_url": "https://xoomar.com/markets/insiders/borr",
-      "sec_url": "https://xoomar.com/markets/insiders/borr",
-      "source_rule": "Xoomar SEC-derived Form 4: txCode=P and isOpenMarket=true",
-      "discovery_source": "Xoomar",
-      "freshness_basis": "transaction_date_proxy",
-      "possible_private_placement": false,
-      "market": {
-        "price": 4.845,
-        "sma20": 4.5617,
-        "sma50": 4.0747,
-        "atr14_pct": 5.3,
-        "avg_dollar_volume_20d": 37385397.07,
-        "volume_ratio_20d": 0.19,
-        "trend": "bullish",
-        "technical_confirmation": "watch",
-        "market_cap": 1508791530.09,
-        "name": "Borr Drilling Limited",
-        "spread_pct": 0.0,
-        "short_float_pct": 13.19
-      },
-      "conviction": {
-        "score": 62,
-        "data_completeness_pct": 95,
-        "components": {
-          "insider_role": {
-            "points": 8,
-            "max": 12
-          },
-          "purchase_value": {
-            "points": 13,
-            "max": 15
-          },
-          "position_increase": {
-            "points": 2,
-            "max": 12
-          },
-          "cluster_buying": {
-            "points": 0,
-            "max": 14
-          },
-          "filing_freshness": {
-            "points": 6,
-            "max": 10,
-            "proxy": true
-          },
-          "market_cap": {
-            "points": 7,
-            "max": 7
-          },
-          "dollar_volume": {
-            "points": 7,
-            "max": 8
-          },
-          "spread": {
-            "points": 5,
-            "max": 5
-          },
-          "short_interest": {
-            "points": 5,
-            "max": 5
-          },
-          "trend": {
-            "points": 6,
-            "max": 6
-          },
-          "technical_confirmation": {
-            "points": 3,
-            "max": 6
-          }
-        },
-        "freshness_hours": 90.3,
-        "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
-        "cluster_insiders_10d": 1,
-        "management_cluster_10d": 1,
-        "cluster_value_10d": 2499250.0,
-        "risk_status": "PASS",
-        "risk_flags": [],
-        "price_vs_insider_pct": -3.07,
-        "verdict": "İZLE / TEYİT BEKLE"
       }
     },
     {
@@ -474,8 +266,8 @@
         "sma20": 36.739,
         "sma50": 36.7646,
         "atr14_pct": 2.38,
-        "avg_dollar_volume_20d": 14974680.46,
-        "volume_ratio_20d": 0.47,
+        "avg_dollar_volume_20d": 14988977.21,
+        "volume_ratio_20d": 0.49,
         "trend": "neutral",
         "technical_confirmation": "watch",
         "market_cap": 3747999954.22,
@@ -533,7 +325,7 @@
             "max": 6
           }
         },
-        "freshness_hours": 66.3,
+        "freshness_hours": 71.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 1,
         "management_cluster_10d": 1,
@@ -541,6 +333,216 @@
         "risk_status": "PASS",
         "risk_flags": [],
         "price_vs_insider_pct": 1.79,
+        "verdict": "İZLE / TEYİT BEKLE"
+      }
+    },
+    {
+      "id": "xoomar:NAT|HANSSON ALEXANDER|2026-12-21|500000.0000|6.9800",
+      "source_key": "NAT|HANSSON ALEXANDER|2026-12-21|500000.0000|6.9800",
+      "accession": null,
+      "ticker": "NAT",
+      "issuer": "Nordic American Tankers Limited",
+      "issuer_cik": null,
+      "insider": "Hansson Alexander",
+      "insider_cik": "Hansson Alexander",
+      "role": "Director",
+      "officer_title": "Director",
+      "role_points": 8,
+      "is_entity": false,
+      "transaction_date": "2026-12-21",
+      "filed_at": null,
+      "shares": 500000.0,
+      "avg_price": 6.98,
+      "value_usd": 3490000.0,
+      "post_shares": 7000000.0,
+      "prior_shares_est": 6500000.0,
+      "position_increase_pct": 7.69,
+      "new_position": false,
+      "transaction_count": 1,
+      "source_url": "https://xoomar.com/markets/insiders/nat",
+      "sec_url": "https://xoomar.com/markets/insiders/nat",
+      "source_rule": "Xoomar SEC-derived Form 4: txCode=P and isOpenMarket=true",
+      "discovery_source": "Xoomar",
+      "freshness_basis": "transaction_date_proxy",
+      "possible_private_placement": false,
+      "market": {
+        "price": 7.61,
+        "sma20": 6.84,
+        "sma50": 6.9762,
+        "atr14_pct": 4.47,
+        "avg_dollar_volume_20d": 40931726.66,
+        "volume_ratio_20d": 0.36,
+        "trend": "neutral",
+        "technical_confirmation": "watch",
+        "market_cap": 1611422573.7,
+        "name": "Nordic American Tankers Limited",
+        "spread_pct": 1.437,
+        "short_float_pct": 9.87
+      },
+      "conviction": {
+        "score": 58,
+        "data_completeness_pct": 95,
+        "components": {
+          "insider_role": {
+            "points": 8,
+            "max": 12
+          },
+          "purchase_value": {
+            "points": 13,
+            "max": 15
+          },
+          "position_increase": {
+            "points": 5,
+            "max": 12
+          },
+          "cluster_buying": {
+            "points": 0,
+            "max": 14
+          },
+          "filing_freshness": {
+            "points": 6,
+            "max": 10,
+            "proxy": true
+          },
+          "market_cap": {
+            "points": 7,
+            "max": 7
+          },
+          "dollar_volume": {
+            "points": 7,
+            "max": 8
+          },
+          "spread": {
+            "points": 1,
+            "max": 5
+          },
+          "short_interest": {
+            "points": 5,
+            "max": 5
+          },
+          "trend": {
+            "points": 3,
+            "max": 6
+          },
+          "technical_confirmation": {
+            "points": 3,
+            "max": 6
+          }
+        },
+        "freshness_hours": 95.2,
+        "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
+        "cluster_insiders_10d": 1,
+        "management_cluster_10d": 1,
+        "cluster_value_10d": 3490000.0,
+        "risk_status": "WARN",
+        "risk_flags": [
+          "Spread geniş"
+        ],
+        "price_vs_insider_pct": 9.03,
+        "verdict": "İZLE / TEYİT BEKLE"
+      }
+    },
+    {
+      "id": "xoomar:BORR|TROIM TOR OLAV|2026-12-21|500000.0000|4.9985",
+      "source_key": "BORR|TROIM TOR OLAV|2026-12-21|500000.0000|4.9985",
+      "accession": null,
+      "ticker": "BORR",
+      "issuer": "Borr Drilling Limited",
+      "issuer_cik": null,
+      "insider": "Troim Tor Olav",
+      "insider_cik": "Troim Tor Olav",
+      "role": "Director",
+      "officer_title": "Director",
+      "role_points": 8,
+      "is_entity": false,
+      "transaction_date": "2026-12-21",
+      "filed_at": null,
+      "shares": 500000.0,
+      "avg_price": 4.9985,
+      "value_usd": 2499250.0,
+      "post_shares": 51117808.0,
+      "prior_shares_est": 50617808.0,
+      "position_increase_pct": 0.99,
+      "new_position": false,
+      "transaction_count": 1,
+      "source_url": "https://xoomar.com/markets/insiders/borr",
+      "sec_url": "https://xoomar.com/markets/insiders/borr",
+      "source_rule": "Xoomar SEC-derived Form 4: txCode=P and isOpenMarket=true",
+      "discovery_source": "Xoomar",
+      "freshness_basis": "transaction_date_proxy",
+      "possible_private_placement": false,
+      "market": {
+        "price": 4.81,
+        "sma20": 4.56,
+        "sma50": 4.074,
+        "atr14_pct": 5.33,
+        "avg_dollar_volume_20d": 37424885.06,
+        "volume_ratio_20d": 0.21,
+        "trend": "bullish",
+        "technical_confirmation": "watch",
+        "market_cap": 1497892154.32,
+        "name": "Borr Drilling Limited",
+        "spread_pct": 0.821,
+        "short_float_pct": 13.19
+      },
+      "conviction": {
+        "score": 58,
+        "data_completeness_pct": 95,
+        "components": {
+          "insider_role": {
+            "points": 8,
+            "max": 12
+          },
+          "purchase_value": {
+            "points": 13,
+            "max": 15
+          },
+          "position_increase": {
+            "points": 2,
+            "max": 12
+          },
+          "cluster_buying": {
+            "points": 0,
+            "max": 14
+          },
+          "filing_freshness": {
+            "points": 6,
+            "max": 10,
+            "proxy": true
+          },
+          "market_cap": {
+            "points": 7,
+            "max": 7
+          },
+          "dollar_volume": {
+            "points": 7,
+            "max": 8
+          },
+          "spread": {
+            "points": 1,
+            "max": 5
+          },
+          "short_interest": {
+            "points": 5,
+            "max": 5
+          },
+          "trend": {
+            "points": 6,
+            "max": 6
+          },
+          "technical_confirmation": {
+            "points": 3,
+            "max": 6
+          }
+        },
+        "freshness_hours": 95.2,
+        "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
+        "cluster_insiders_10d": 1,
+        "management_cluster_10d": 1,
+        "cluster_value_10d": 2499250.0,
+        "risk_status": "PASS",
+        "risk_flags": [],
+        "price_vs_insider_pct": -3.77,
         "verdict": "İZLE / TEYİT BEKLE"
       }
     },
@@ -578,7 +580,7 @@
         "sma20": 0.7682,
         "sma50": 1.5779,
         "atr14_pct": 18.79,
-        "avg_dollar_volume_20d": 1402613.59,
+        "avg_dollar_volume_20d": 1402707.43,
         "volume_ratio_20d": 0.02,
         "trend": "neutral",
         "technical_confirmation": "watch",
@@ -637,7 +639,7 @@
             "max": 6
           }
         },
-        "freshness_hours": 66.3,
+        "freshness_hours": 71.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 4,
         "management_cluster_10d": 4,
@@ -686,7 +688,7 @@
         "sma20": 0.7682,
         "sma50": 1.5779,
         "atr14_pct": 18.79,
-        "avg_dollar_volume_20d": 1402613.59,
+        "avg_dollar_volume_20d": 1402707.43,
         "volume_ratio_20d": 0.02,
         "trend": "neutral",
         "technical_confirmation": "watch",
@@ -745,7 +747,7 @@
             "max": 6
           }
         },
-        "freshness_hours": 90.3,
+        "freshness_hours": 95.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 4,
         "management_cluster_10d": 4,
@@ -794,7 +796,7 @@
         "sma20": 0.7682,
         "sma50": 1.5779,
         "atr14_pct": 18.79,
-        "avg_dollar_volume_20d": 1402613.59,
+        "avg_dollar_volume_20d": 1402707.43,
         "volume_ratio_20d": 0.02,
         "trend": "neutral",
         "technical_confirmation": "watch",
@@ -853,7 +855,7 @@
             "max": 6
           }
         },
-        "freshness_hours": 66.3,
+        "freshness_hours": 71.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 4,
         "management_cluster_10d": 4,
@@ -902,7 +904,7 @@
         "sma20": 0.7682,
         "sma50": 1.5779,
         "atr14_pct": 18.79,
-        "avg_dollar_volume_20d": 1402613.59,
+        "avg_dollar_volume_20d": 1402707.43,
         "volume_ratio_20d": 0.02,
         "trend": "neutral",
         "technical_confirmation": "watch",
@@ -961,7 +963,7 @@
             "max": 6
           }
         },
-        "freshness_hours": 90.3,
+        "freshness_hours": 95.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 4,
         "management_cluster_10d": 4,
@@ -1010,7 +1012,7 @@
         "sma20": 0.7682,
         "sma50": 1.5779,
         "atr14_pct": 18.79,
-        "avg_dollar_volume_20d": 1402613.59,
+        "avg_dollar_volume_20d": 1402707.43,
         "volume_ratio_20d": 0.02,
         "trend": "neutral",
         "technical_confirmation": "watch",
@@ -1069,7 +1071,7 @@
             "max": 6
           }
         },
-        "freshness_hours": 90.3,
+        "freshness_hours": 95.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 4,
         "management_cluster_10d": 4,
@@ -1118,7 +1120,7 @@
         "sma20": 0.7682,
         "sma50": 1.5779,
         "atr14_pct": 18.79,
-        "avg_dollar_volume_20d": 1402613.59,
+        "avg_dollar_volume_20d": 1402707.43,
         "volume_ratio_20d": 0.02,
         "trend": "neutral",
         "technical_confirmation": "watch",
@@ -1177,7 +1179,7 @@
             "max": 6
           }
         },
-        "freshness_hours": 66.3,
+        "freshness_hours": 71.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 4,
         "management_cluster_10d": 4,
@@ -1226,7 +1228,7 @@
         "sma20": 0.7682,
         "sma50": 1.5779,
         "atr14_pct": 18.79,
-        "avg_dollar_volume_20d": 1402613.59,
+        "avg_dollar_volume_20d": 1402707.43,
         "volume_ratio_20d": 0.02,
         "trend": "neutral",
         "technical_confirmation": "watch",
@@ -1285,7 +1287,7 @@
             "max": 6
           }
         },
-        "freshness_hours": 90.3,
+        "freshness_hours": 95.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 4,
         "management_cluster_10d": 4,
@@ -1334,7 +1336,7 @@
         "sma20": 0.7682,
         "sma50": 1.5779,
         "atr14_pct": 18.79,
-        "avg_dollar_volume_20d": 1402613.59,
+        "avg_dollar_volume_20d": 1402707.43,
         "volume_ratio_20d": 0.02,
         "trend": "neutral",
         "technical_confirmation": "watch",
@@ -1393,7 +1395,7 @@
             "max": 6
           }
         },
-        "freshness_hours": 66.3,
+        "freshness_hours": 71.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 4,
         "management_cluster_10d": 4,
@@ -1442,7 +1444,7 @@
         "sma20": 0.7682,
         "sma50": 1.5779,
         "atr14_pct": 18.79,
-        "avg_dollar_volume_20d": 1402613.59,
+        "avg_dollar_volume_20d": 1402707.43,
         "volume_ratio_20d": 0.02,
         "trend": "neutral",
         "technical_confirmation": "watch",
@@ -1501,7 +1503,7 @@
             "max": 6
           }
         },
-        "freshness_hours": 42.3,
+        "freshness_hours": 47.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 4,
         "management_cluster_10d": 4,
@@ -1550,7 +1552,7 @@
         "sma20": 0.7682,
         "sma50": 1.5779,
         "atr14_pct": 18.79,
-        "avg_dollar_volume_20d": 1402613.59,
+        "avg_dollar_volume_20d": 1402707.43,
         "volume_ratio_20d": 0.02,
         "trend": "neutral",
         "technical_confirmation": "watch",
@@ -1609,7 +1611,7 @@
             "max": 6
           }
         },
-        "freshness_hours": 42.3,
+        "freshness_hours": 47.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 4,
         "management_cluster_10d": 4,
@@ -1658,7 +1660,7 @@
         "sma20": 0.7682,
         "sma50": 1.5779,
         "atr14_pct": 18.79,
-        "avg_dollar_volume_20d": 1402613.59,
+        "avg_dollar_volume_20d": 1402707.43,
         "volume_ratio_20d": 0.02,
         "trend": "neutral",
         "technical_confirmation": "watch",
@@ -1717,7 +1719,7 @@
             "max": 6
           }
         },
-        "freshness_hours": 42.3,
+        "freshness_hours": 47.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 4,
         "management_cluster_10d": 4,
@@ -1766,7 +1768,7 @@
         "sma20": 0.7682,
         "sma50": 1.5779,
         "atr14_pct": 18.79,
-        "avg_dollar_volume_20d": 1402613.59,
+        "avg_dollar_volume_20d": 1402707.43,
         "volume_ratio_20d": 0.02,
         "trend": "neutral",
         "technical_confirmation": "watch",
@@ -1825,7 +1827,7 @@
             "max": 6
           }
         },
-        "freshness_hours": 42.3,
+        "freshness_hours": 47.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 4,
         "management_cluster_10d": 4,
@@ -1874,8 +1876,8 @@
         "sma20": 18.6315,
         "sma50": 17.5795,
         "atr14_pct": 11.6,
-        "avg_dollar_volume_20d": 4935439.93,
-        "volume_ratio_20d": 0.31,
+        "avg_dollar_volume_20d": 4936638.07,
+        "volume_ratio_20d": 0.32,
         "trend": "neutral",
         "technical_confirmation": "unconfirmed",
         "market_cap": 233089944.72,
@@ -1933,7 +1935,7 @@
             "max": 6
           }
         },
-        "freshness_hours": 90.3,
+        "freshness_hours": 95.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 1,
         "management_cluster_10d": 1,
@@ -1980,7 +1982,7 @@
         "sma20": 0.761,
         "sma50": 0.6727,
         "atr14_pct": 10.87,
-        "avg_dollar_volume_20d": 1732554.5,
+        "avg_dollar_volume_20d": 1732766.8,
         "volume_ratio_20d": 0.36,
         "trend": "bullish",
         "technical_confirmation": "watch",
@@ -2039,7 +2041,7 @@
             "max": 6
           }
         },
-        "freshness_hours": 90.3,
+        "freshness_hours": 95.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 1,
         "management_cluster_10d": 1,
@@ -2086,7 +2088,7 @@
         "sma20": 2.6782,
         "sma50": 3.7652,
         "atr14_pct": 6.7,
-        "avg_dollar_volume_20d": 3182065.99,
+        "avg_dollar_volume_20d": 3183460.6,
         "volume_ratio_20d": 0.77,
         "trend": "neutral",
         "technical_confirmation": "watch",
@@ -2145,7 +2147,7 @@
             "max": 6
           }
         },
-        "freshness_hours": 66.3,
+        "freshness_hours": 71.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 1,
         "management_cluster_10d": 1,
@@ -2251,7 +2253,7 @@
             "max": 6
           }
         },
-        "freshness_hours": 90.3,
+        "freshness_hours": 95.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 7,
         "management_cluster_10d": 7,
@@ -2358,7 +2360,7 @@
             "max": 6
           }
         },
-        "freshness_hours": 90.3,
+        "freshness_hours": 95.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 7,
         "management_cluster_10d": 7,
@@ -2465,7 +2467,7 @@
             "max": 6
           }
         },
-        "freshness_hours": 90.3,
+        "freshness_hours": 95.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 7,
         "management_cluster_10d": 7,
@@ -2572,7 +2574,7 @@
             "max": 6
           }
         },
-        "freshness_hours": 90.3,
+        "freshness_hours": 95.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 7,
         "management_cluster_10d": 7,
@@ -2679,7 +2681,7 @@
             "max": 6
           }
         },
-        "freshness_hours": 90.3,
+        "freshness_hours": 95.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 7,
         "management_cluster_10d": 7,
@@ -2786,7 +2788,7 @@
             "max": 6
           }
         },
-        "freshness_hours": 90.3,
+        "freshness_hours": 95.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 7,
         "management_cluster_10d": 7,
@@ -2798,209 +2800,6 @@
         ],
         "price_vs_insider_pct": 7.93,
         "verdict": "RİSKLİ / ELE"
-      }
-    },
-    {
-      "id": "xoomar:AOUT|GLUCHOWSKI GREGORY J. JR.|2026-12-21|10000.0000|16.7400",
-      "source_key": "AOUT|GLUCHOWSKI GREGORY J. JR.|2026-12-21|10000.0000|16.7400",
-      "accession": null,
-      "ticker": "AOUT",
-      "issuer": "American Outdoor Brands, Inc.",
-      "issuer_cik": null,
-      "insider": "Gluchowski Gregory J. Jr.",
-      "insider_cik": "Gluchowski Gregory J. Jr.",
-      "role": "Director",
-      "officer_title": "Director",
-      "role_points": 8,
-      "is_entity": false,
-      "transaction_date": "2026-12-21",
-      "filed_at": null,
-      "shares": 10000.0,
-      "avg_price": 16.74,
-      "value_usd": 167400.0,
-      "post_shares": 103148.0,
-      "prior_shares_est": 93148.0,
-      "position_increase_pct": 10.74,
-      "new_position": false,
-      "transaction_count": 1,
-      "source_url": "https://xoomar.com/markets/insiders/aout",
-      "sec_url": "https://xoomar.com/markets/insiders/aout",
-      "source_rule": "Xoomar SEC-derived Form 4: txCode=P and isOpenMarket=true",
-      "discovery_source": "Xoomar",
-      "freshness_basis": "transaction_date_proxy",
-      "possible_private_placement": false,
-      "market": {
-        "market_cap": 222442484.63,
-        "price": 17.55,
-        "name": "American Outdoor Brands, Inc.",
-        "spread_pct": 52.921,
-        "short_float_pct": 1.84
-      },
-      "conviction": {
-        "score": 49,
-        "data_completeness_pct": 75,
-        "components": {
-          "insider_role": {
-            "points": 8,
-            "max": 12
-          },
-          "purchase_value": {
-            "points": 7,
-            "max": 15
-          },
-          "position_increase": {
-            "points": 8,
-            "max": 12
-          },
-          "cluster_buying": {
-            "points": 0,
-            "max": 14
-          },
-          "filing_freshness": {
-            "points": 6,
-            "max": 10,
-            "proxy": true
-          },
-          "market_cap": {
-            "points": 7,
-            "max": 7
-          },
-          "dollar_volume": {
-            "points": null,
-            "max": 8
-          },
-          "spread": {
-            "points": 0,
-            "max": 5
-          },
-          "short_interest": {
-            "points": 3,
-            "max": 5
-          },
-          "trend": {
-            "points": null,
-            "max": 6
-          },
-          "technical_confirmation": {
-            "points": null,
-            "max": 6
-          }
-        },
-        "freshness_hours": 90.3,
-        "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
-        "cluster_insiders_10d": 1,
-        "management_cluster_10d": 1,
-        "cluster_value_10d": 167400.0,
-        "risk_status": "BLOCK",
-        "risk_flags": [
-          "Spread %2.5 üzerinde"
-        ],
-        "price_vs_insider_pct": 4.84,
-        "verdict": "RİSKLİ / ELE"
-      }
-    },
-    {
-      "id": "xoomar:TSM|HSU KUO-CHIN|2026-12-21|300.0000|359.0000",
-      "source_key": "TSM|HSU KUO-CHIN|2026-12-21|300.0000|359.0000",
-      "accession": null,
-      "ticker": "TSM",
-      "issuer": "Taiwan Semiconductor Manufactur",
-      "issuer_cik": null,
-      "insider": "Hsu Kuo-Chin",
-      "insider_cik": "Hsu Kuo-Chin",
-      "role": "Reporting person",
-      "officer_title": "VP",
-      "role_points": 3,
-      "is_entity": false,
-      "transaction_date": "2026-12-21",
-      "filed_at": null,
-      "shares": 300.0,
-      "avg_price": 359.0,
-      "value_usd": 107700.0,
-      "post_shares": null,
-      "prior_shares_est": null,
-      "position_increase_pct": null,
-      "new_position": false,
-      "transaction_count": 1,
-      "source_url": "https://xoomar.com/markets/insiders/tsm",
-      "sec_url": "https://xoomar.com/markets/insiders/tsm",
-      "source_rule": "Xoomar SEC-derived Form 4: txCode=P and isOpenMarket=true",
-      "discovery_source": "Xoomar",
-      "freshness_basis": "transaction_date_proxy",
-      "possible_private_placement": false,
-      "market": {
-        "price": 348.84,
-        "sma20": 348.358,
-        "sma50": 376.017,
-        "atr14_pct": 3.8,
-        "avg_dollar_volume_20d": 4446698151.15,
-        "volume_ratio_20d": 0.3,
-        "trend": "neutral",
-        "technical_confirmation": "watch",
-        "market_cap": 1809249220233.53,
-        "name": "Taiwan Semiconductor Manufactur",
-        "spread_pct": 0.017,
-        "short_float_pct": 0.67
-      },
-      "conviction": {
-        "score": 49,
-        "data_completeness_pct": 83,
-        "components": {
-          "insider_role": {
-            "points": 3,
-            "max": 12
-          },
-          "purchase_value": {
-            "points": 7,
-            "max": 15
-          },
-          "position_increase": {
-            "points": null,
-            "max": 12
-          },
-          "cluster_buying": {
-            "points": 0,
-            "max": 14
-          },
-          "filing_freshness": {
-            "points": 6,
-            "max": 10,
-            "proxy": true
-          },
-          "market_cap": {
-            "points": 5,
-            "max": 7
-          },
-          "dollar_volume": {
-            "points": 8,
-            "max": 8
-          },
-          "spread": {
-            "points": 5,
-            "max": 5
-          },
-          "short_interest": {
-            "points": 3,
-            "max": 5
-          },
-          "trend": {
-            "points": 3,
-            "max": 6
-          },
-          "technical_confirmation": {
-            "points": 3,
-            "max": 6
-          }
-        },
-        "freshness_hours": 90.3,
-        "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
-        "cluster_insiders_10d": 1,
-        "management_cluster_10d": 0,
-        "cluster_value_10d": 107700.0,
-        "risk_status": "PASS",
-        "risk_flags": [],
-        "price_vs_insider_pct": -2.83,
-        "verdict": "DÜŞÜK ÖNCELİK"
       }
     },
     {
@@ -3037,7 +2836,7 @@
         "sma20": 2.1595,
         "sma50": 2.1392,
         "atr14_pct": 5.98,
-        "avg_dollar_volume_20d": 167706.8,
+        "avg_dollar_volume_20d": 167707.41,
         "volume_ratio_20d": 2.3,
         "trend": "bullish",
         "technical_confirmation": "confirmed",
@@ -3096,7 +2895,7 @@
             "max": 6
           }
         },
-        "freshness_hours": 42.3,
+        "freshness_hours": 47.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 1,
         "management_cluster_10d": 1,
@@ -3107,112 +2906,6 @@
         ],
         "price_vs_insider_pct": 8.89,
         "verdict": "RİSKLİ / ELE"
-      }
-    },
-    {
-      "id": "xoomar:BPRE|KAMFAR RAMIN|2026-12-23|65000.0000|11.5067",
-      "source_key": "BPRE|KAMFAR RAMIN|2026-12-23|65000.0000|11.5067",
-      "accession": null,
-      "ticker": "BPRE",
-      "issuer": "Bluerock Private Real Estate Fund",
-      "issuer_cik": null,
-      "insider": "KAMFAR RAMIN",
-      "insider_cik": "KAMFAR RAMIN",
-      "role": "Director",
-      "officer_title": "Director",
-      "role_points": 8,
-      "is_entity": false,
-      "transaction_date": "2026-12-23",
-      "filed_at": null,
-      "shares": 65000.0,
-      "avg_price": 11.5067,
-      "value_usd": 747935.5,
-      "post_shares": 4637986.0,
-      "prior_shares_est": 4572986.0,
-      "position_increase_pct": 1.42,
-      "new_position": false,
-      "transaction_count": 1,
-      "source_url": "https://xoomar.com/markets/insiders/bpre",
-      "sec_url": "https://xoomar.com/markets/insiders/bpre",
-      "source_rule": "Xoomar SEC-derived Form 4: txCode=P and isOpenMarket=true",
-      "discovery_source": "Xoomar",
-      "freshness_basis": "transaction_date_proxy",
-      "possible_private_placement": false,
-      "market": {
-        "price": 11.385,
-        "sma20": 11.5918,
-        "sma50": 11.9591,
-        "atr14_pct": 2.63,
-        "avg_dollar_volume_20d": 12008749.45,
-        "volume_ratio_20d": 1.25,
-        "trend": "bearish",
-        "technical_confirmation": "unconfirmed",
-        "market_cap": 1628560207.96,
-        "name": "Bluerock Private Real Estate Fund",
-        "spread_pct": 0.088,
-        "short_float_pct": null
-      },
-      "conviction": {
-        "score": 48,
-        "data_completeness_pct": 90,
-        "components": {
-          "insider_role": {
-            "points": 8,
-            "max": 12
-          },
-          "purchase_value": {
-            "points": 10,
-            "max": 15
-          },
-          "position_increase": {
-            "points": 2,
-            "max": 12
-          },
-          "cluster_buying": {
-            "points": 0,
-            "max": 14
-          },
-          "filing_freshness": {
-            "points": 7,
-            "max": 10,
-            "proxy": true
-          },
-          "market_cap": {
-            "points": 7,
-            "max": 7
-          },
-          "dollar_volume": {
-            "points": 7,
-            "max": 8
-          },
-          "spread": {
-            "points": 5,
-            "max": 5
-          },
-          "short_interest": {
-            "points": null,
-            "max": 5
-          },
-          "trend": {
-            "points": 0,
-            "max": 6
-          },
-          "technical_confirmation": {
-            "points": 0,
-            "max": 6
-          }
-        },
-        "freshness_hours": 42.3,
-        "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
-        "cluster_insiders_10d": 1,
-        "management_cluster_10d": 1,
-        "cluster_value_10d": 1616953.0,
-        "risk_status": "WARN",
-        "risk_flags": [
-          "Mevcut trend aşağı"
-        ],
-        "price_vs_insider_pct": -1.06,
-        "verdict": "DÜŞÜK ÖNCELİK"
       }
     },
     {
@@ -3245,15 +2938,15 @@
       "freshness_basis": "transaction_date_proxy",
       "possible_private_placement": false,
       "market": {
-        "price": 0.2303,
-        "sma20": 0.3667,
-        "sma50": 0.4216,
-        "atr14_pct": 21.02,
-        "avg_dollar_volume_20d": 153532.88,
-        "volume_ratio_20d": 0.29,
+        "price": 0.237,
+        "sma20": 0.3767,
+        "sma50": 0.428,
+        "atr14_pct": 20.22,
+        "avg_dollar_volume_20d": 154338.03,
+        "volume_ratio_20d": 3.19,
         "trend": "bearish",
         "technical_confirmation": "unconfirmed",
-        "market_cap": 53971061.61,
+        "market_cap": 55541215.44,
         "name": "Jushi Holdings Inc.",
         "spread_pct": 3.582,
         "short_float_pct": null
@@ -3308,7 +3001,7 @@
             "max": 6
           }
         },
-        "freshness_hours": 66.3,
+        "freshness_hours": 71.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 2,
         "management_cluster_10d": 2,
@@ -3319,7 +3012,7 @@
           "20g dolar hacmi $0.5M altında",
           "Spread %2.5 üzerinde"
         ],
-        "price_vs_insider_pct": -11.42,
+        "price_vs_insider_pct": -8.85,
         "verdict": "RİSKLİ / ELE"
       }
     },
@@ -3357,7 +3050,7 @@
         "sma20": 2.1595,
         "sma50": 2.1392,
         "atr14_pct": 5.98,
-        "avg_dollar_volume_20d": 167706.8,
+        "avg_dollar_volume_20d": 167707.41,
         "volume_ratio_20d": 2.3,
         "trend": "bullish",
         "technical_confirmation": "confirmed",
@@ -3416,7 +3109,7 @@
             "max": 6
           }
         },
-        "freshness_hours": 66.3,
+        "freshness_hours": 71.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 1,
         "management_cluster_10d": 1,
@@ -3459,15 +3152,15 @@
       "freshness_basis": "transaction_date_proxy",
       "possible_private_placement": false,
       "market": {
-        "price": 1.125,
-        "sma20": 0.9862,
-        "sma50": 1.0961,
-        "atr14_pct": 7.24,
-        "avg_dollar_volume_20d": 34747.49,
+        "price": 1.09,
+        "sma20": 0.9845,
+        "sma50": 1.0954,
+        "atr14_pct": 7.47,
+        "avg_dollar_volume_20d": 34733.39,
         "volume_ratio_20d": 0.23,
         "trend": "neutral",
         "technical_confirmation": "watch",
-        "market_cap": 7509375.0,
+        "market_cap": 7275750.22,
         "name": "American Shared Hospital Servic",
         "spread_pct": 6.222,
         "short_float_pct": 0.17
@@ -3522,7 +3215,7 @@
             "max": 6
           }
         },
-        "freshness_hours": 66.3,
+        "freshness_hours": 71.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 2,
         "management_cluster_10d": 2,
@@ -3533,67 +3226,67 @@
           "Spread %2.5 üzerinde",
           "Piyasa değeri $30M altında"
         ],
-        "price_vs_insider_pct": 4.17,
+        "price_vs_insider_pct": 0.93,
         "verdict": "RİSKLİ / ELE"
       }
     },
     {
-      "id": "xoomar:BPRE|KAMFAR RAMIN|2026-12-22|75000.0000|11.5869",
-      "source_key": "BPRE|KAMFAR RAMIN|2026-12-22|75000.0000|11.5869",
+      "id": "xoomar:TSM|HSU KUO-CHIN|2026-12-21|300.0000|359.0000",
+      "source_key": "TSM|HSU KUO-CHIN|2026-12-21|300.0000|359.0000",
       "accession": null,
-      "ticker": "BPRE",
-      "issuer": "Bluerock Private Real Estate Fund",
+      "ticker": "TSM",
+      "issuer": "Taiwan Semiconductor Manufactur",
       "issuer_cik": null,
-      "insider": "KAMFAR RAMIN",
-      "insider_cik": "KAMFAR RAMIN",
-      "role": "Director",
-      "officer_title": "Director",
-      "role_points": 8,
+      "insider": "Hsu Kuo-Chin",
+      "insider_cik": "Hsu Kuo-Chin",
+      "role": "Reporting person",
+      "officer_title": "VP",
+      "role_points": 3,
       "is_entity": false,
-      "transaction_date": "2026-12-22",
+      "transaction_date": "2026-12-21",
       "filed_at": null,
-      "shares": 75000.0,
-      "avg_price": 11.5869,
-      "value_usd": 869017.5,
-      "post_shares": 4572986.0,
-      "prior_shares_est": 4497986.0,
-      "position_increase_pct": 1.67,
+      "shares": 300.0,
+      "avg_price": 359.0,
+      "value_usd": 107700.0,
+      "post_shares": 2288.0,
+      "prior_shares_est": 1988.0,
+      "position_increase_pct": 15.09,
       "new_position": false,
       "transaction_count": 1,
-      "source_url": "https://xoomar.com/markets/insiders/bpre",
-      "sec_url": "https://xoomar.com/markets/insiders/bpre",
+      "source_url": "https://xoomar.com/markets/insiders/tsm",
+      "sec_url": "https://xoomar.com/markets/insiders/tsm",
       "source_rule": "Xoomar SEC-derived Form 4: txCode=P and isOpenMarket=true",
       "discovery_source": "Xoomar",
       "freshness_basis": "transaction_date_proxy",
       "possible_private_placement": false,
       "market": {
-        "price": 11.385,
-        "sma20": 11.5918,
-        "sma50": 11.9591,
-        "atr14_pct": 2.63,
-        "avg_dollar_volume_20d": 12008749.45,
-        "volume_ratio_20d": 1.25,
-        "trend": "bearish",
+        "price": 348.11,
+        "sma20": 348.3215,
+        "sma50": 376.0024,
+        "atr14_pct": 3.81,
+        "avg_dollar_volume_20d": 4449328981.13,
+        "volume_ratio_20d": 0.31,
+        "trend": "neutral",
         "technical_confirmation": "unconfirmed",
-        "market_cap": 1628560207.96,
-        "name": "Bluerock Private Real Estate Fund",
-        "spread_pct": 0.088,
-        "short_float_pct": null
+        "market_cap": 1805463037967.61,
+        "name": "Taiwan Semiconductor Manufactur",
+        "spread_pct": 0.196,
+        "short_float_pct": 0.67
       },
       "conviction": {
         "score": 47,
-        "data_completeness_pct": 90,
+        "data_completeness_pct": 95,
         "components": {
           "insider_role": {
-            "points": 8,
+            "points": 3,
             "max": 12
           },
           "purchase_value": {
-            "points": 10,
+            "points": 7,
             "max": 15
           },
           "position_increase": {
-            "points": 2,
+            "points": 8,
             "max": 12
           },
           "cluster_buying": {
@@ -3606,23 +3299,23 @@
             "proxy": true
           },
           "market_cap": {
-            "points": 7,
+            "points": 5,
             "max": 7
           },
           "dollar_volume": {
-            "points": 7,
+            "points": 8,
             "max": 8
           },
           "spread": {
-            "points": 5,
+            "points": 4,
             "max": 5
           },
           "short_interest": {
-            "points": null,
+            "points": 3,
             "max": 5
           },
           "trend": {
-            "points": 0,
+            "points": 3,
             "max": 6
           },
           "technical_confirmation": {
@@ -3630,16 +3323,14 @@
             "max": 6
           }
         },
-        "freshness_hours": 66.3,
+        "freshness_hours": 95.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 1,
-        "management_cluster_10d": 1,
-        "cluster_value_10d": 1616953.0,
-        "risk_status": "WARN",
-        "risk_flags": [
-          "Mevcut trend aşağı"
-        ],
-        "price_vs_insider_pct": -1.74,
+        "management_cluster_10d": 0,
+        "cluster_value_10d": 107700.0,
+        "risk_status": "PASS",
+        "risk_flags": [],
+        "price_vs_insider_pct": -3.03,
         "verdict": "DÜŞÜK ÖNCELİK"
       }
     },
@@ -3736,7 +3427,7 @@
             "max": 6
           }
         },
-        "freshness_hours": 90.3,
+        "freshness_hours": 95.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 7,
         "management_cluster_10d": 7,
@@ -3843,7 +3534,7 @@
             "max": 6
           }
         },
-        "freshness_hours": 42.3,
+        "freshness_hours": 47.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 2,
         "management_cluster_10d": 2,
@@ -3890,7 +3581,7 @@
         "sma20": 132.779,
         "sma50": 160.6606,
         "atr14_pct": 4.85,
-        "avg_dollar_volume_20d": 356088200.34,
+        "avg_dollar_volume_20d": 356091719.73,
         "volume_ratio_20d": 0.22,
         "trend": "bearish",
         "technical_confirmation": "unconfirmed",
@@ -3949,7 +3640,7 @@
             "max": 6
           }
         },
-        "freshness_hours": 66.3,
+        "freshness_hours": 71.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 1,
         "management_cluster_10d": 1,
@@ -3996,7 +3687,7 @@
         "sma20": 132.779,
         "sma50": 160.6606,
         "atr14_pct": 4.85,
-        "avg_dollar_volume_20d": 356088200.34,
+        "avg_dollar_volume_20d": 356091719.73,
         "volume_ratio_20d": 0.22,
         "trend": "bearish",
         "technical_confirmation": "unconfirmed",
@@ -4055,7 +3746,7 @@
             "max": 6
           }
         },
-        "freshness_hours": 66.3,
+        "freshness_hours": 71.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 1,
         "management_cluster_10d": 1,
@@ -4098,15 +3789,15 @@
       "freshness_basis": "transaction_date_proxy",
       "possible_private_placement": false,
       "market": {
-        "price": 0.2303,
-        "sma20": 0.3667,
-        "sma50": 0.4216,
-        "atr14_pct": 21.02,
-        "avg_dollar_volume_20d": 153532.88,
-        "volume_ratio_20d": 0.29,
+        "price": 0.237,
+        "sma20": 0.3767,
+        "sma50": 0.428,
+        "atr14_pct": 20.22,
+        "avg_dollar_volume_20d": 154338.03,
+        "volume_ratio_20d": 3.19,
         "trend": "bearish",
         "technical_confirmation": "unconfirmed",
-        "market_cap": 53971061.61,
+        "market_cap": 55541215.44,
         "name": "Jushi Holdings Inc.",
         "spread_pct": 3.582,
         "short_float_pct": null
@@ -4161,7 +3852,7 @@
             "max": 6
           }
         },
-        "freshness_hours": 42.3,
+        "freshness_hours": 47.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 2,
         "management_cluster_10d": 2,
@@ -4172,7 +3863,7 @@
           "20g dolar hacmi $0.5M altında",
           "Spread %2.5 üzerinde"
         ],
-        "price_vs_insider_pct": -6.38,
+        "price_vs_insider_pct": -3.66,
         "verdict": "RİSKLİ / ELE"
       }
     },
@@ -4269,7 +3960,7 @@
             "max": 6
           }
         },
-        "freshness_hours": 66.3,
+        "freshness_hours": 71.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 2,
         "management_cluster_10d": 2,
@@ -4316,7 +4007,7 @@
         "sma20": 5.51,
         "sma50": 6.1018,
         "atr14_pct": 11.51,
-        "avg_dollar_volume_20d": 4122194.99,
+        "avg_dollar_volume_20d": 4122399.25,
         "volume_ratio_20d": 0.19,
         "trend": "neutral",
         "technical_confirmation": "unconfirmed",
@@ -4375,7 +4066,7 @@
             "max": 6
           }
         },
-        "freshness_hours": 66.3,
+        "freshness_hours": 71.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 1,
         "management_cluster_10d": 1,
@@ -4389,62 +4080,62 @@
       }
     },
     {
-      "id": "xoomar:LEO|SABA CAPITAL MANAGEMENT, L.P.|2026-12-21|180925.0000|5.5800",
-      "source_key": "LEO|SABA CAPITAL MANAGEMENT, L.P.|2026-12-21|180925.0000|5.5800",
+      "id": "xoomar:AOUT|GLUCHOWSKI GREGORY J. JR.|2026-12-21|10000.0000|16.7400",
+      "source_key": "AOUT|GLUCHOWSKI GREGORY J. JR.|2026-12-21|10000.0000|16.7400",
       "accession": null,
-      "ticker": "LEO",
-      "issuer": "Dreyfus Strategic Municipals, I",
+      "ticker": "AOUT",
+      "issuer": "American Outdoor Brands, Inc.",
       "issuer_cik": null,
-      "insider": "Saba Capital Management, L.P.",
-      "insider_cik": "Saba Capital Management, L.P.",
-      "role": "Entity / beneficial owner",
-      "officer_title": "10% owner",
-      "role_points": 3,
-      "is_entity": true,
+      "insider": "Gluchowski Gregory J. Jr.",
+      "insider_cik": "Gluchowski Gregory J. Jr.",
+      "role": "Director",
+      "officer_title": "Director",
+      "role_points": 8,
+      "is_entity": false,
       "transaction_date": "2026-12-21",
       "filed_at": null,
-      "shares": 180925.0,
-      "avg_price": 5.58,
-      "value_usd": 1009561.5,
-      "post_shares": null,
-      "prior_shares_est": null,
-      "position_increase_pct": null,
+      "shares": 10000.0,
+      "avg_price": 16.74,
+      "value_usd": 167400.0,
+      "post_shares": 103148.0,
+      "prior_shares_est": 93148.0,
+      "position_increase_pct": 10.74,
       "new_position": false,
       "transaction_count": 1,
-      "source_url": "https://xoomar.com/markets/insiders/leo",
-      "sec_url": "https://xoomar.com/markets/insiders/leo",
+      "source_url": "https://xoomar.com/markets/insiders/aout",
+      "sec_url": "https://xoomar.com/markets/insiders/aout",
       "source_rule": "Xoomar SEC-derived Form 4: txCode=P and isOpenMarket=true",
       "discovery_source": "Xoomar",
       "freshness_basis": "transaction_date_proxy",
       "possible_private_placement": false,
       "market": {
-        "price": 5.555,
-        "sma20": 5.6927,
-        "sma50": 5.7865,
-        "atr14_pct": 1.26,
-        "avg_dollar_volume_20d": 1693390.44,
-        "volume_ratio_20d": 0.65,
+        "price": 17.55,
+        "sma20": 17.7717,
+        "sma50": 18.0393,
+        "atr14_pct": 6.29,
+        "avg_dollar_volume_20d": 5118133.08,
+        "volume_ratio_20d": 0.24,
         "trend": "bearish",
         "technical_confirmation": "unconfirmed",
-        "market_cap": 346025683.28,
-        "name": "Dreyfus Strategic Municipals, I",
-        "spread_pct": 0.18,
-        "short_float_pct": 0.58
+        "market_cap": 222442484.63,
+        "name": "American Outdoor Brands, Inc.",
+        "spread_pct": 52.921,
+        "short_float_pct": 1.84
       },
       "conviction": {
         "score": 44,
-        "data_completeness_pct": 83,
+        "data_completeness_pct": 95,
         "components": {
           "insider_role": {
-            "points": 3,
+            "points": 8,
             "max": 12
           },
           "purchase_value": {
-            "points": 13,
+            "points": 7,
             "max": 15
           },
           "position_increase": {
-            "points": null,
+            "points": 8,
             "max": 12
           },
           "cluster_buying": {
@@ -4461,11 +4152,11 @@
             "max": 7
           },
           "dollar_volume": {
-            "points": 3,
+            "points": 5,
             "max": 8
           },
           "spread": {
-            "points": 4,
+            "points": 0,
             "max": 5
           },
           "short_interest": {
@@ -4481,17 +4172,17 @@
             "max": 6
           }
         },
-        "freshness_hours": 90.3,
+        "freshness_hours": 95.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 1,
-        "management_cluster_10d": 0,
-        "cluster_value_10d": 1739755.08,
-        "risk_status": "WARN",
+        "management_cluster_10d": 1,
+        "cluster_value_10d": 167400.0,
+        "risk_status": "BLOCK",
         "risk_flags": [
-          "Mevcut trend aşağı"
+          "Spread %2.5 üzerinde"
         ],
-        "price_vs_insider_pct": -0.45,
-        "verdict": "DÜŞÜK ÖNCELİK"
+        "price_vs_insider_pct": 4.84,
+        "verdict": "RİSKLİ / ELE"
       }
     },
     {
@@ -4524,15 +4215,15 @@
       "freshness_basis": "transaction_date_proxy",
       "possible_private_placement": false,
       "market": {
-        "price": 2.52,
-        "sma20": 2.4363,
-        "sma50": 2.2375,
-        "atr14_pct": 6.46,
-        "avg_dollar_volume_20d": 286844.11,
+        "price": 2.48,
+        "sma20": 2.4343,
+        "sma50": 2.2367,
+        "atr14_pct": 6.45,
+        "avg_dollar_volume_20d": 286659.24,
         "volume_ratio_20d": 0.82,
         "trend": "bullish",
         "technical_confirmation": "watch",
-        "market_cap": 230763691.13,
+        "market_cap": 227100778.87,
         "name": "Yatsen Holding Limited",
         "spread_pct": 0.8,
         "short_float_pct": 0.51
@@ -4587,7 +4278,7 @@
             "max": 6
           }
         },
-        "freshness_hours": 90.3,
+        "freshness_hours": 95.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 1,
         "management_cluster_10d": 1,
@@ -4595,9 +4286,9 @@
         "risk_status": "BLOCK",
         "risk_flags": [
           "20g dolar hacmi $0.5M altında",
-          "Fiyat insider alımından sonra %1908 yükselmiş"
+          "Fiyat insider alımından sonra %1876 yükselmiş"
         ],
-        "price_vs_insider_pct": 1907.97,
+        "price_vs_insider_pct": 1876.1,
         "verdict": "RİSKLİ / ELE"
       }
     },
@@ -4631,15 +4322,15 @@
       "freshness_basis": "transaction_date_proxy",
       "possible_private_placement": false,
       "market": {
-        "price": 2.52,
-        "sma20": 2.4363,
-        "sma50": 2.2375,
-        "atr14_pct": 6.46,
-        "avg_dollar_volume_20d": 286844.11,
+        "price": 2.48,
+        "sma20": 2.4343,
+        "sma50": 2.2367,
+        "atr14_pct": 6.45,
+        "avg_dollar_volume_20d": 286659.24,
         "volume_ratio_20d": 0.82,
         "trend": "bullish",
         "technical_confirmation": "watch",
-        "market_cap": 230763691.13,
+        "market_cap": 227100778.87,
         "name": "Yatsen Holding Limited",
         "spread_pct": 0.8,
         "short_float_pct": 0.51
@@ -4694,7 +4385,7 @@
             "max": 6
           }
         },
-        "freshness_hours": 66.3,
+        "freshness_hours": 71.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 1,
         "management_cluster_10d": 1,
@@ -4702,9 +4393,9 @@
         "risk_status": "BLOCK",
         "risk_flags": [
           "20g dolar hacmi $0.5M altında",
-          "Fiyat insider alımından sonra %1919 yükselmiş"
+          "Fiyat insider alımından sonra %1887 yükselmiş"
         ],
-        "price_vs_insider_pct": 1919.23,
+        "price_vs_insider_pct": 1887.18,
         "verdict": "RİSKLİ / ELE"
       }
     },
@@ -4801,7 +4492,7 @@
             "max": 6
           }
         },
-        "freshness_hours": 42.3,
+        "freshness_hours": 47.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 2,
         "management_cluster_10d": 2,
@@ -4811,6 +4502,112 @@
           "20g dolar hacmi $0.5M altında"
         ],
         "price_vs_insider_pct": 0.06,
+        "verdict": "RİSKLİ / ELE"
+      }
+    },
+    {
+      "id": "xoomar:BPRE|KAMFAR RAMIN|2026-12-23|65000.0000|11.5067",
+      "source_key": "BPRE|KAMFAR RAMIN|2026-12-23|65000.0000|11.5067",
+      "accession": null,
+      "ticker": "BPRE",
+      "issuer": "Bluerock Private Real Estate Fund",
+      "issuer_cik": null,
+      "insider": "KAMFAR RAMIN",
+      "insider_cik": "KAMFAR RAMIN",
+      "role": "Director",
+      "officer_title": "Director",
+      "role_points": 8,
+      "is_entity": false,
+      "transaction_date": "2026-12-23",
+      "filed_at": null,
+      "shares": 65000.0,
+      "avg_price": 11.5067,
+      "value_usd": 747935.5,
+      "post_shares": 4637986.0,
+      "prior_shares_est": 4572986.0,
+      "position_increase_pct": 1.42,
+      "new_position": false,
+      "transaction_count": 1,
+      "source_url": "https://xoomar.com/markets/insiders/bpre",
+      "sec_url": "https://xoomar.com/markets/insiders/bpre",
+      "source_rule": "Xoomar SEC-derived Form 4: txCode=P and isOpenMarket=true",
+      "discovery_source": "Xoomar",
+      "freshness_basis": "transaction_date_proxy",
+      "possible_private_placement": false,
+      "market": {
+        "price": 11.39,
+        "sma20": 11.592,
+        "sma50": 11.9592,
+        "atr14_pct": 2.63,
+        "avg_dollar_volume_20d": 12009197.21,
+        "volume_ratio_20d": 1.25,
+        "trend": "bearish",
+        "technical_confirmation": "unconfirmed",
+        "market_cap": 1629275446.19,
+        "name": "Bluerock Private Real Estate Fund",
+        "spread_pct": 3.939,
+        "short_float_pct": null
+      },
+      "conviction": {
+        "score": 43,
+        "data_completeness_pct": 90,
+        "components": {
+          "insider_role": {
+            "points": 8,
+            "max": 12
+          },
+          "purchase_value": {
+            "points": 10,
+            "max": 15
+          },
+          "position_increase": {
+            "points": 2,
+            "max": 12
+          },
+          "cluster_buying": {
+            "points": 0,
+            "max": 14
+          },
+          "filing_freshness": {
+            "points": 7,
+            "max": 10,
+            "proxy": true
+          },
+          "market_cap": {
+            "points": 7,
+            "max": 7
+          },
+          "dollar_volume": {
+            "points": 7,
+            "max": 8
+          },
+          "spread": {
+            "points": 0,
+            "max": 5
+          },
+          "short_interest": {
+            "points": null,
+            "max": 5
+          },
+          "trend": {
+            "points": 0,
+            "max": 6
+          },
+          "technical_confirmation": {
+            "points": 0,
+            "max": 6
+          }
+        },
+        "freshness_hours": 47.2,
+        "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
+        "cluster_insiders_10d": 1,
+        "management_cluster_10d": 1,
+        "cluster_value_10d": 1616953.0,
+        "risk_status": "BLOCK",
+        "risk_flags": [
+          "Spread %2.5 üzerinde"
+        ],
+        "price_vs_insider_pct": -1.01,
         "verdict": "RİSKLİ / ELE"
       }
     },
@@ -4848,7 +4645,7 @@
         "sma20": 132.779,
         "sma50": 160.6606,
         "atr14_pct": 4.85,
-        "avg_dollar_volume_20d": 356088200.34,
+        "avg_dollar_volume_20d": 356091719.73,
         "volume_ratio_20d": 0.22,
         "trend": "bearish",
         "technical_confirmation": "unconfirmed",
@@ -4907,7 +4704,7 @@
             "max": 6
           }
         },
-        "freshness_hours": 66.3,
+        "freshness_hours": 71.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 1,
         "management_cluster_10d": 1,
@@ -4921,54 +4718,54 @@
       }
     },
     {
-      "id": "xoomar:LEO|SABA CAPITAL MANAGEMENT, L.P.|2026-12-21|131094.0000|5.5700",
-      "source_key": "LEO|SABA CAPITAL MANAGEMENT, L.P.|2026-12-21|131094.0000|5.5700",
+      "id": "xoomar:BPRE|KAMFAR RAMIN|2026-12-22|75000.0000|11.5869",
+      "source_key": "BPRE|KAMFAR RAMIN|2026-12-22|75000.0000|11.5869",
       "accession": null,
-      "ticker": "LEO",
-      "issuer": "Dreyfus Strategic Municipals, I",
+      "ticker": "BPRE",
+      "issuer": "Bluerock Private Real Estate Fund",
       "issuer_cik": null,
-      "insider": "Saba Capital Management, L.P.",
-      "insider_cik": "Saba Capital Management, L.P.",
-      "role": "Entity / beneficial owner",
-      "officer_title": "10% owner",
-      "role_points": 3,
-      "is_entity": true,
-      "transaction_date": "2026-12-21",
+      "insider": "KAMFAR RAMIN",
+      "insider_cik": "KAMFAR RAMIN",
+      "role": "Director",
+      "officer_title": "Director",
+      "role_points": 8,
+      "is_entity": false,
+      "transaction_date": "2026-12-22",
       "filed_at": null,
-      "shares": 131094.0,
-      "avg_price": 5.57,
-      "value_usd": 730193.58,
-      "post_shares": null,
-      "prior_shares_est": null,
-      "position_increase_pct": null,
+      "shares": 75000.0,
+      "avg_price": 11.5869,
+      "value_usd": 869017.5,
+      "post_shares": 4572986.0,
+      "prior_shares_est": 4497986.0,
+      "position_increase_pct": 1.67,
       "new_position": false,
       "transaction_count": 1,
-      "source_url": "https://xoomar.com/markets/insiders/leo",
-      "sec_url": "https://xoomar.com/markets/insiders/leo",
+      "source_url": "https://xoomar.com/markets/insiders/bpre",
+      "sec_url": "https://xoomar.com/markets/insiders/bpre",
       "source_rule": "Xoomar SEC-derived Form 4: txCode=P and isOpenMarket=true",
       "discovery_source": "Xoomar",
       "freshness_basis": "transaction_date_proxy",
       "possible_private_placement": false,
       "market": {
-        "price": 5.555,
-        "sma20": 5.6927,
-        "sma50": 5.7865,
-        "atr14_pct": 1.26,
-        "avg_dollar_volume_20d": 1693390.44,
-        "volume_ratio_20d": 0.65,
+        "price": 11.39,
+        "sma20": 11.592,
+        "sma50": 11.9592,
+        "atr14_pct": 2.63,
+        "avg_dollar_volume_20d": 12009197.21,
+        "volume_ratio_20d": 1.25,
         "trend": "bearish",
         "technical_confirmation": "unconfirmed",
-        "market_cap": 346025683.28,
-        "name": "Dreyfus Strategic Municipals, I",
-        "spread_pct": 0.18,
-        "short_float_pct": 0.58
+        "market_cap": 1629275446.19,
+        "name": "Bluerock Private Real Estate Fund",
+        "spread_pct": 3.939,
+        "short_float_pct": null
       },
       "conviction": {
-        "score": 41,
-        "data_completeness_pct": 83,
+        "score": 42,
+        "data_completeness_pct": 90,
         "components": {
           "insider_role": {
-            "points": 3,
+            "points": 8,
             "max": 12
           },
           "purchase_value": {
@@ -4976,7 +4773,7 @@
             "max": 15
           },
           "position_increase": {
-            "points": null,
+            "points": 2,
             "max": 12
           },
           "cluster_buying": {
@@ -4993,15 +4790,15 @@
             "max": 7
           },
           "dollar_volume": {
-            "points": 3,
+            "points": 7,
             "max": 8
           },
           "spread": {
-            "points": 4,
+            "points": 0,
             "max": 5
           },
           "short_interest": {
-            "points": 3,
+            "points": null,
             "max": 5
           },
           "trend": {
@@ -5013,17 +4810,17 @@
             "max": 6
           }
         },
-        "freshness_hours": 90.3,
+        "freshness_hours": 71.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 1,
-        "management_cluster_10d": 0,
-        "cluster_value_10d": 1739755.08,
-        "risk_status": "WARN",
+        "management_cluster_10d": 1,
+        "cluster_value_10d": 1616953.0,
+        "risk_status": "BLOCK",
         "risk_flags": [
-          "Mevcut trend aşağı"
+          "Spread %2.5 üzerinde"
         ],
-        "price_vs_insider_pct": -0.27,
-        "verdict": "DÜŞÜK ÖNCELİK"
+        "price_vs_insider_pct": -1.7,
+        "verdict": "RİSKLİ / ELE"
       }
     },
     {
@@ -5060,7 +4857,7 @@
         "sma20": 5.51,
         "sma50": 6.1018,
         "atr14_pct": 11.51,
-        "avg_dollar_volume_20d": 4122194.99,
+        "avg_dollar_volume_20d": 4122399.25,
         "volume_ratio_20d": 0.19,
         "trend": "neutral",
         "technical_confirmation": "unconfirmed",
@@ -5119,7 +4916,7 @@
             "max": 6
           }
         },
-        "freshness_hours": 66.3,
+        "freshness_hours": 71.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 1,
         "management_cluster_10d": 1,
@@ -5166,8 +4963,8 @@
         "sma20": 3.549,
         "sma50": 3.8629,
         "atr14_pct": 6.58,
-        "avg_dollar_volume_20d": 633928.53,
-        "volume_ratio_20d": 0.88,
+        "avg_dollar_volume_20d": 633993.21,
+        "volume_ratio_20d": 0.89,
         "trend": "neutral",
         "technical_confirmation": "watch",
         "market_cap": 325516668.04,
@@ -5225,7 +5022,7 @@
             "max": 6
           }
         },
-        "freshness_hours": 66.3,
+        "freshness_hours": 71.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 1,
         "management_cluster_10d": 1,
@@ -5272,7 +5069,7 @@
         "sma20": 8.9528,
         "sma50": 12.679,
         "atr14_pct": 15.17,
-        "avg_dollar_volume_20d": 6791737.45,
+        "avg_dollar_volume_20d": 6792676.24,
         "volume_ratio_20d": 0.32,
         "trend": "bearish",
         "technical_confirmation": "unconfirmed",
@@ -5331,7 +5128,7 @@
             "max": 6
           }
         },
-        "freshness_hours": 42.3,
+        "freshness_hours": 47.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 1,
         "management_cluster_10d": 1,
@@ -5341,113 +5138,6 @@
           "Spread %2.5 üzerinde"
         ],
         "price_vs_insider_pct": -0.97,
-        "verdict": "RİSKLİ / ELE"
-      }
-    },
-    {
-      "id": "xoomar:DCM|AULT MILTON C III|2026-12-21|10000.0000|4.2415",
-      "source_key": "DCM|AULT MILTON C III|2026-12-21|10000.0000|4.2415",
-      "accession": null,
-      "ticker": "DCM",
-      "issuer": "DeFi Capital Markets, Inc.",
-      "issuer_cik": null,
-      "insider": "AULT MILTON C III",
-      "insider_cik": "AULT MILTON C III",
-      "role": "Director",
-      "officer_title": "Director, 10% owner",
-      "role_points": 8,
-      "is_entity": false,
-      "transaction_date": "2026-12-21",
-      "filed_at": null,
-      "shares": 10000.0,
-      "avg_price": 4.2415,
-      "value_usd": 42415.0,
-      "post_shares": 94213.0,
-      "prior_shares_est": 84213.0,
-      "position_increase_pct": 11.87,
-      "new_position": false,
-      "transaction_count": 1,
-      "source_url": "https://xoomar.com/markets/insiders/dcm",
-      "sec_url": "https://xoomar.com/markets/insiders/dcm",
-      "source_rule": "Xoomar SEC-derived Form 4: txCode=P and isOpenMarket=true",
-      "discovery_source": "Xoomar",
-      "freshness_basis": "transaction_date_proxy",
-      "possible_private_placement": false,
-      "market": {
-        "price": 4.2,
-        "sma20": 3.8375,
-        "sma50": 3.6136,
-        "atr14_pct": 8.5,
-        "avg_dollar_volume_20d": 49732.81,
-        "volume_ratio_20d": 0.46,
-        "trend": "bullish",
-        "technical_confirmation": "watch",
-        "market_cap": 12719544.02,
-        "name": "DeFi Capital Markets, Inc.",
-        "spread_pct": 0.475,
-        "short_float_pct": 0.53
-      },
-      "conviction": {
-        "score": 39,
-        "data_completeness_pct": 95,
-        "components": {
-          "insider_role": {
-            "points": 8,
-            "max": 12
-          },
-          "purchase_value": {
-            "points": 1,
-            "max": 15
-          },
-          "position_increase": {
-            "points": 8,
-            "max": 12
-          },
-          "cluster_buying": {
-            "points": 0,
-            "max": 14
-          },
-          "filing_freshness": {
-            "points": 6,
-            "max": 10,
-            "proxy": true
-          },
-          "market_cap": {
-            "points": 1,
-            "max": 7
-          },
-          "dollar_volume": {
-            "points": 0,
-            "max": 8
-          },
-          "spread": {
-            "points": 3,
-            "max": 5
-          },
-          "short_interest": {
-            "points": 3,
-            "max": 5
-          },
-          "trend": {
-            "points": 6,
-            "max": 6
-          },
-          "technical_confirmation": {
-            "points": 3,
-            "max": 6
-          }
-        },
-        "freshness_hours": 90.3,
-        "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
-        "cluster_insiders_10d": 1,
-        "management_cluster_10d": 1,
-        "cluster_value_10d": 42415.0,
-        "risk_status": "BLOCK",
-        "risk_flags": [
-          "20g dolar hacmi $0.5M altında",
-          "Piyasa değeri $30M altında"
-        ],
-        "price_vs_insider_pct": -0.98,
         "verdict": "RİSKLİ / ELE"
       }
     },
@@ -5485,8 +5175,8 @@
         "sma20": 3.549,
         "sma50": 3.8629,
         "atr14_pct": 6.58,
-        "avg_dollar_volume_20d": 633928.53,
-        "volume_ratio_20d": 0.88,
+        "avg_dollar_volume_20d": 633993.21,
+        "volume_ratio_20d": 0.89,
         "trend": "neutral",
         "technical_confirmation": "watch",
         "market_cap": 325516668.04,
@@ -5544,7 +5234,7 @@
             "max": 6
           }
         },
-        "freshness_hours": 42.3,
+        "freshness_hours": 47.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 1,
         "management_cluster_10d": 1,
@@ -5591,7 +5281,7 @@
         "sma20": 47.856,
         "sma50": 46.246,
         "atr14_pct": 4.35,
-        "avg_dollar_volume_20d": 958997.27,
+        "avg_dollar_volume_20d": 959011.24,
         "volume_ratio_20d": 0.68,
         "trend": "neutral",
         "technical_confirmation": "unconfirmed",
@@ -5650,7 +5340,7 @@
             "max": 6
           }
         },
-        "freshness_hours": 42.3,
+        "freshness_hours": 47.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 1,
         "management_cluster_10d": 1,
@@ -5693,15 +5383,15 @@
       "freshness_basis": "transaction_date_proxy",
       "possible_private_placement": false,
       "market": {
-        "price": 1.125,
-        "sma20": 0.9862,
-        "sma50": 1.0961,
-        "atr14_pct": 7.24,
-        "avg_dollar_volume_20d": 34747.49,
+        "price": 1.09,
+        "sma20": 0.9845,
+        "sma50": 1.0954,
+        "atr14_pct": 7.47,
+        "avg_dollar_volume_20d": 34733.39,
         "volume_ratio_20d": 0.23,
         "trend": "neutral",
         "technical_confirmation": "watch",
-        "market_cap": 7509375.0,
+        "market_cap": 7275750.22,
         "name": "American Shared Hospital Servic",
         "spread_pct": 6.222,
         "short_float_pct": 0.17
@@ -5756,7 +5446,7 @@
             "max": 6
           }
         },
-        "freshness_hours": 66.3,
+        "freshness_hours": 71.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 2,
         "management_cluster_10d": 2,
@@ -5767,16 +5457,16 @@
           "Spread %2.5 üzerinde",
           "Piyasa değeri $30M altında"
         ],
-        "price_vs_insider_pct": 7.14,
+        "price_vs_insider_pct": 3.81,
         "verdict": "RİSKLİ / ELE"
       }
     },
     {
-      "id": "xoomar:MXF|SABA CAPITAL MANAGEMENT, L.P.|2026-12-22|34963.0000|19.8600",
-      "source_key": "MXF|SABA CAPITAL MANAGEMENT, L.P.|2026-12-22|34963.0000|19.8600",
+      "id": "xoomar:LEO|SABA CAPITAL MANAGEMENT, L.P.|2026-12-21|180925.0000|5.5800",
+      "source_key": "LEO|SABA CAPITAL MANAGEMENT, L.P.|2026-12-21|180925.0000|5.5800",
       "accession": null,
-      "ticker": "MXF",
-      "issuer": "MXF",
+      "ticker": "LEO",
+      "issuer": "Dreyfus Strategic Municipals, I",
       "issuer_cik": null,
       "insider": "Saba Capital Management, L.P.",
       "insider_cik": "Saba Capital Management, L.P.",
@@ -5784,37 +5474,50 @@
       "officer_title": "10% owner",
       "role_points": 3,
       "is_entity": true,
-      "transaction_date": "2026-12-22",
+      "transaction_date": "2026-12-21",
       "filed_at": null,
-      "shares": 34963.0,
-      "avg_price": 19.86,
-      "value_usd": 694365.18,
-      "post_shares": null,
-      "prior_shares_est": null,
-      "position_increase_pct": null,
+      "shares": 180925.0,
+      "avg_price": 5.58,
+      "value_usd": 1009561.5,
+      "post_shares": 7876188.0,
+      "prior_shares_est": 7695263.0,
+      "position_increase_pct": 2.35,
       "new_position": false,
       "transaction_count": 1,
-      "source_url": "https://xoomar.com/markets/insiders/mxf",
-      "sec_url": "https://xoomar.com/markets/insiders/mxf",
+      "source_url": "https://xoomar.com/markets/insiders/leo",
+      "sec_url": "https://xoomar.com/markets/insiders/leo",
       "source_rule": "Xoomar SEC-derived Form 4: txCode=P and isOpenMarket=true",
       "discovery_source": "Xoomar",
       "freshness_basis": "transaction_date_proxy",
       "possible_private_placement": false,
-      "market": {},
+      "market": {
+        "price": 5.55,
+        "sma20": 5.6925,
+        "sma50": 5.7864,
+        "atr14_pct": 1.26,
+        "avg_dollar_volume_20d": 1693343.49,
+        "volume_ratio_20d": 0.65,
+        "trend": "bearish",
+        "technical_confirmation": "unconfirmed",
+        "market_cap": 345714251.58,
+        "name": "Dreyfus Strategic Municipals, I",
+        "spread_pct": 5.443,
+        "short_float_pct": 0.58
+      },
       "conviction": {
         "score": 37,
-        "data_completeness_pct": 46,
+        "data_completeness_pct": 95,
         "components": {
           "insider_role": {
             "points": 3,
             "max": 12
           },
           "purchase_value": {
-            "points": 10,
+            "points": 13,
             "max": 15
           },
           "position_increase": {
-            "points": null,
+            "points": 2,
             "max": 12
           },
           "cluster_buying": {
@@ -5827,77 +5530,92 @@
             "proxy": true
           },
           "market_cap": {
-            "points": null,
+            "points": 7,
             "max": 7
           },
           "dollar_volume": {
-            "points": null,
+            "points": 3,
             "max": 8
           },
           "spread": {
-            "points": null,
+            "points": 0,
             "max": 5
           },
           "short_interest": {
-            "points": null,
+            "points": 3,
             "max": 5
           },
           "trend": {
-            "points": null,
+            "points": 0,
             "max": 6
           },
           "technical_confirmation": {
-            "points": null,
+            "points": 0,
             "max": 6
           }
         },
-        "freshness_hours": 66.3,
+        "freshness_hours": 95.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 1,
         "management_cluster_10d": 0,
-        "cluster_value_10d": 713641.56,
-        "risk_status": "PASS",
-        "risk_flags": [],
-        "price_vs_insider_pct": null,
-        "verdict": "DÜŞÜK ÖNCELİK"
+        "cluster_value_10d": 1739755.08,
+        "risk_status": "BLOCK",
+        "risk_flags": [
+          "Spread %2.5 üzerinde"
+        ],
+        "price_vs_insider_pct": -0.54,
+        "verdict": "RİSKLİ / ELE"
       }
     },
     {
-      "id": "xoomar:AGIG|GILLESPIE EDWARD OLIVER|2026-12-22|9600.0000|0.6480",
-      "source_key": "AGIG|GILLESPIE EDWARD OLIVER|2026-12-22|9600.0000|0.6480",
+      "id": "xoomar:DCM|AULT MILTON C III|2026-12-21|10000.0000|4.2415",
+      "source_key": "DCM|AULT MILTON C III|2026-12-21|10000.0000|4.2415",
       "accession": null,
-      "ticker": "AGIG",
-      "issuer": "AGIG",
+      "ticker": "DCM",
+      "issuer": "DeFi Capital Markets, Inc.",
       "issuer_cik": null,
-      "insider": "Gillespie Edward Oliver",
-      "insider_cik": "Gillespie Edward Oliver",
-      "role": "CEO / President",
-      "officer_title": "Chief Executive Officer",
-      "role_points": 12,
+      "insider": "AULT MILTON C III",
+      "insider_cik": "AULT MILTON C III",
+      "role": "Director",
+      "officer_title": "Director, 10% owner",
+      "role_points": 8,
       "is_entity": false,
-      "transaction_date": "2026-12-22",
+      "transaction_date": "2026-12-21",
       "filed_at": null,
-      "shares": 9600.0,
-      "avg_price": 0.648,
-      "value_usd": 6220.8,
-      "post_shares": null,
-      "prior_shares_est": null,
-      "position_increase_pct": null,
+      "shares": 10000.0,
+      "avg_price": 4.2415,
+      "value_usd": 42415.0,
+      "post_shares": 94213.0,
+      "prior_shares_est": 84213.0,
+      "position_increase_pct": 11.87,
       "new_position": false,
       "transaction_count": 1,
-      "source_url": "https://xoomar.com/markets/insiders/agig",
-      "sec_url": "https://xoomar.com/markets/insiders/agig",
+      "source_url": "https://xoomar.com/markets/insiders/dcm",
+      "sec_url": "https://xoomar.com/markets/insiders/dcm",
       "source_rule": "Xoomar SEC-derived Form 4: txCode=P and isOpenMarket=true",
       "discovery_source": "Xoomar",
       "freshness_basis": "transaction_date_proxy",
       "possible_private_placement": false,
-      "market": {},
+      "market": {
+        "price": 4.17,
+        "sma20": 3.836,
+        "sma50": 3.613,
+        "atr14_pct": 8.32,
+        "avg_dollar_volume_20d": 49745.03,
+        "volume_ratio_20d": 0.47,
+        "trend": "bullish",
+        "technical_confirmation": "watch",
+        "market_cap": 12628690.94,
+        "name": "DeFi Capital Markets, Inc.",
+        "spread_pct": 8.0,
+        "short_float_pct": 0.53
+      },
       "conviction": {
-        "score": 37,
-        "data_completeness_pct": 46,
+        "score": 36,
+        "data_completeness_pct": 95,
         "components": {
           "insider_role": {
-            "points": 12,
+            "points": 8,
             "max": 12
           },
           "purchase_value": {
@@ -5905,7 +5623,7 @@
             "max": 15
           },
           "position_increase": {
-            "points": null,
+            "points": 8,
             "max": 12
           },
           "cluster_buying": {
@@ -5918,130 +5636,43 @@
             "proxy": true
           },
           "market_cap": {
-            "points": null,
-            "max": 7
-          },
-          "dollar_volume": {
-            "points": null,
-            "max": 8
-          },
-          "spread": {
-            "points": null,
-            "max": 5
-          },
-          "short_interest": {
-            "points": null,
-            "max": 5
-          },
-          "trend": {
-            "points": null,
-            "max": 6
-          },
-          "technical_confirmation": {
-            "points": null,
-            "max": 6
-          }
-        },
-        "freshness_hours": 66.3,
-        "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
-        "cluster_insiders_10d": 1,
-        "management_cluster_10d": 1,
-        "cluster_value_10d": 6220.8,
-        "risk_status": "PASS",
-        "risk_flags": [],
-        "price_vs_insider_pct": null,
-        "verdict": "DÜŞÜK ÖNCELİK"
-      }
-    },
-    {
-      "id": "xoomar:PUSA|FOX ANDREW SCOTT|2026-12-22|2500.0000|2.1500",
-      "source_key": "PUSA|FOX ANDREW SCOTT|2026-12-22|2500.0000|2.1500",
-      "accession": null,
-      "ticker": "PUSA",
-      "issuer": "PUSA",
-      "issuer_cik": null,
-      "insider": "Fox Andrew Scott",
-      "insider_cik": "Fox Andrew Scott",
-      "role": "CEO / President",
-      "officer_title": "CHIEF EXECUTIVE OFFICER",
-      "role_points": 12,
-      "is_entity": false,
-      "transaction_date": "2026-12-22",
-      "filed_at": null,
-      "shares": 2500.0,
-      "avg_price": 2.15,
-      "value_usd": 5375.0,
-      "post_shares": null,
-      "prior_shares_est": null,
-      "position_increase_pct": null,
-      "new_position": false,
-      "transaction_count": 1,
-      "source_url": "https://xoomar.com/markets/insiders/pusa",
-      "sec_url": "https://xoomar.com/markets/insiders/pusa",
-      "source_rule": "Xoomar SEC-derived Form 4: txCode=P and isOpenMarket=true",
-      "discovery_source": "Xoomar",
-      "freshness_basis": "transaction_date_proxy",
-      "possible_private_placement": false,
-      "market": {},
-      "conviction": {
-        "score": 37,
-        "data_completeness_pct": 46,
-        "components": {
-          "insider_role": {
-            "points": 12,
-            "max": 12
-          },
-          "purchase_value": {
             "points": 1,
-            "max": 15
-          },
-          "position_increase": {
-            "points": null,
-            "max": 12
-          },
-          "cluster_buying": {
-            "points": 0,
-            "max": 14
-          },
-          "filing_freshness": {
-            "points": 6,
-            "max": 10,
-            "proxy": true
-          },
-          "market_cap": {
-            "points": null,
             "max": 7
           },
           "dollar_volume": {
-            "points": null,
+            "points": 0,
             "max": 8
           },
           "spread": {
-            "points": null,
+            "points": 0,
             "max": 5
           },
           "short_interest": {
-            "points": null,
+            "points": 3,
             "max": 5
           },
           "trend": {
-            "points": null,
+            "points": 6,
             "max": 6
           },
           "technical_confirmation": {
-            "points": null,
+            "points": 3,
             "max": 6
           }
         },
-        "freshness_hours": 66.3,
+        "freshness_hours": 95.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 1,
         "management_cluster_10d": 1,
-        "cluster_value_10d": 5375.0,
-        "risk_status": "PASS",
-        "risk_flags": [],
-        "price_vs_insider_pct": null,
-        "verdict": "DÜŞÜK ÖNCELİK"
+        "cluster_value_10d": 42415.0,
+        "risk_status": "BLOCK",
+        "risk_flags": [
+          "20g dolar hacmi $0.5M altında",
+          "Spread %2.5 üzerinde",
+          "Piyasa değeri $30M altında"
+        ],
+        "price_vs_insider_pct": -1.69,
+        "verdict": "RİSKLİ / ELE"
       }
     },
     {
@@ -6074,22 +5705,15 @@
       "freshness_basis": "transaction_date_proxy",
       "possible_private_placement": false,
       "market": {
-        "price": 36.84,
-        "sma20": 37.0365,
-        "sma50": 42.6162,
-        "atr14_pct": 5.69,
-        "avg_dollar_volume_20d": 11196242.48,
-        "volume_ratio_20d": 0.37,
-        "trend": "bearish",
-        "technical_confirmation": "unconfirmed",
         "market_cap": 307165842.67,
+        "price": 36.84,
         "name": "Citi Trends, Inc.",
         "spread_pct": 56.086,
         "short_float_pct": 26.52
       },
       "conviction": {
         "score": 35,
-        "data_completeness_pct": 95,
+        "data_completeness_pct": 75,
         "components": {
           "insider_role": {
             "points": 8,
@@ -6117,7 +5741,7 @@
             "max": 7
           },
           "dollar_volume": {
-            "points": 7,
+            "points": null,
             "max": 8
           },
           "spread": {
@@ -6129,15 +5753,15 @@
             "max": 5
           },
           "trend": {
-            "points": 0,
+            "points": null,
             "max": 6
           },
           "technical_confirmation": {
-            "points": 0,
+            "points": null,
             "max": 6
           }
         },
-        "freshness_hours": 66.3,
+        "freshness_hours": 71.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 1,
         "management_cluster_10d": 1,
@@ -6180,15 +5804,15 @@
       "freshness_basis": "transaction_date_proxy",
       "possible_private_placement": false,
       "market": {
-        "price": 0.2303,
-        "sma20": 0.3667,
-        "sma50": 0.4216,
-        "atr14_pct": 21.02,
-        "avg_dollar_volume_20d": 153532.88,
-        "volume_ratio_20d": 0.29,
+        "price": 0.237,
+        "sma20": 0.3767,
+        "sma50": 0.428,
+        "atr14_pct": 20.22,
+        "avg_dollar_volume_20d": 154338.03,
+        "volume_ratio_20d": 3.19,
         "trend": "bearish",
         "technical_confirmation": "unconfirmed",
-        "market_cap": 53971061.61,
+        "market_cap": 55541215.44,
         "name": "Jushi Holdings Inc.",
         "spread_pct": 3.582,
         "short_float_pct": null
@@ -6243,7 +5867,7 @@
             "max": 6
           }
         },
-        "freshness_hours": 90.3,
+        "freshness_hours": 95.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 2,
         "management_cluster_10d": 2,
@@ -6254,7 +5878,7 @@
           "20g dolar hacmi $0.5M altında",
           "Spread %2.5 üzerinde"
         ],
-        "price_vs_insider_pct": -14.7,
+        "price_vs_insider_pct": -12.22,
         "verdict": "RİSKLİ / ELE"
       }
     },
@@ -6292,7 +5916,7 @@
         "sma20": 47.856,
         "sma50": 46.246,
         "atr14_pct": 4.35,
-        "avg_dollar_volume_20d": 958997.27,
+        "avg_dollar_volume_20d": 959011.24,
         "volume_ratio_20d": 0.68,
         "trend": "neutral",
         "technical_confirmation": "unconfirmed",
@@ -6351,7 +5975,7 @@
             "max": 6
           }
         },
-        "freshness_hours": 42.3,
+        "freshness_hours": 47.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 1,
         "management_cluster_10d": 1,
@@ -6361,6 +5985,203 @@
           "Spread geniş"
         ],
         "price_vs_insider_pct": -0.64,
+        "verdict": "DÜŞÜK ÖNCELİK"
+      }
+    },
+    {
+      "id": "xoomar:LEO|SABA CAPITAL MANAGEMENT, L.P.|2026-12-21|131094.0000|5.5700",
+      "source_key": "LEO|SABA CAPITAL MANAGEMENT, L.P.|2026-12-21|131094.0000|5.5700",
+      "accession": null,
+      "ticker": "LEO",
+      "issuer": "Dreyfus Strategic Municipals, I",
+      "issuer_cik": null,
+      "insider": "Saba Capital Management, L.P.",
+      "insider_cik": "Saba Capital Management, L.P.",
+      "role": "Entity / beneficial owner",
+      "officer_title": "10% owner",
+      "role_points": 3,
+      "is_entity": true,
+      "transaction_date": "2026-12-21",
+      "filed_at": null,
+      "shares": 131094.0,
+      "avg_price": 5.57,
+      "value_usd": 730193.58,
+      "post_shares": 8007282.0,
+      "prior_shares_est": 7876188.0,
+      "position_increase_pct": 1.66,
+      "new_position": false,
+      "transaction_count": 1,
+      "source_url": "https://xoomar.com/markets/insiders/leo",
+      "sec_url": "https://xoomar.com/markets/insiders/leo",
+      "source_rule": "Xoomar SEC-derived Form 4: txCode=P and isOpenMarket=true",
+      "discovery_source": "Xoomar",
+      "freshness_basis": "transaction_date_proxy",
+      "possible_private_placement": false,
+      "market": {
+        "price": 5.55,
+        "sma20": 5.6925,
+        "sma50": 5.7864,
+        "atr14_pct": 1.26,
+        "avg_dollar_volume_20d": 1693343.49,
+        "volume_ratio_20d": 0.65,
+        "trend": "bearish",
+        "technical_confirmation": "unconfirmed",
+        "market_cap": 345714251.58,
+        "name": "Dreyfus Strategic Municipals, I",
+        "spread_pct": 5.443,
+        "short_float_pct": 0.58
+      },
+      "conviction": {
+        "score": 34,
+        "data_completeness_pct": 95,
+        "components": {
+          "insider_role": {
+            "points": 3,
+            "max": 12
+          },
+          "purchase_value": {
+            "points": 10,
+            "max": 15
+          },
+          "position_increase": {
+            "points": 2,
+            "max": 12
+          },
+          "cluster_buying": {
+            "points": 0,
+            "max": 14
+          },
+          "filing_freshness": {
+            "points": 6,
+            "max": 10,
+            "proxy": true
+          },
+          "market_cap": {
+            "points": 7,
+            "max": 7
+          },
+          "dollar_volume": {
+            "points": 3,
+            "max": 8
+          },
+          "spread": {
+            "points": 0,
+            "max": 5
+          },
+          "short_interest": {
+            "points": 3,
+            "max": 5
+          },
+          "trend": {
+            "points": 0,
+            "max": 6
+          },
+          "technical_confirmation": {
+            "points": 0,
+            "max": 6
+          }
+        },
+        "freshness_hours": 95.2,
+        "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
+        "cluster_insiders_10d": 1,
+        "management_cluster_10d": 0,
+        "cluster_value_10d": 1739755.08,
+        "risk_status": "BLOCK",
+        "risk_flags": [
+          "Spread %2.5 üzerinde"
+        ],
+        "price_vs_insider_pct": -0.36,
+        "verdict": "RİSKLİ / ELE"
+      }
+    },
+    {
+      "id": "xoomar:MXF|SABA CAPITAL MANAGEMENT, L.P.|2026-12-22|34963.0000|19.8600",
+      "source_key": "MXF|SABA CAPITAL MANAGEMENT, L.P.|2026-12-22|34963.0000|19.8600",
+      "accession": null,
+      "ticker": "MXF",
+      "issuer": "MXF",
+      "issuer_cik": null,
+      "insider": "Saba Capital Management, L.P.",
+      "insider_cik": "Saba Capital Management, L.P.",
+      "role": "Entity / beneficial owner",
+      "officer_title": "10% owner",
+      "role_points": 3,
+      "is_entity": true,
+      "transaction_date": "2026-12-22",
+      "filed_at": null,
+      "shares": 34963.0,
+      "avg_price": 19.86,
+      "value_usd": 694365.18,
+      "post_shares": 3111780.0,
+      "prior_shares_est": 3076817.0,
+      "position_increase_pct": 1.14,
+      "new_position": false,
+      "transaction_count": 1,
+      "source_url": "https://xoomar.com/markets/insiders/mxf",
+      "sec_url": "https://xoomar.com/markets/insiders/mxf",
+      "source_rule": "Xoomar SEC-derived Form 4: txCode=P and isOpenMarket=true",
+      "discovery_source": "Xoomar",
+      "freshness_basis": "transaction_date_proxy",
+      "possible_private_placement": false,
+      "market": {},
+      "conviction": {
+        "score": 33,
+        "data_completeness_pct": 58,
+        "components": {
+          "insider_role": {
+            "points": 3,
+            "max": 12
+          },
+          "purchase_value": {
+            "points": 10,
+            "max": 15
+          },
+          "position_increase": {
+            "points": 2,
+            "max": 12
+          },
+          "cluster_buying": {
+            "points": 0,
+            "max": 14
+          },
+          "filing_freshness": {
+            "points": 6,
+            "max": 10,
+            "proxy": true
+          },
+          "market_cap": {
+            "points": null,
+            "max": 7
+          },
+          "dollar_volume": {
+            "points": null,
+            "max": 8
+          },
+          "spread": {
+            "points": null,
+            "max": 5
+          },
+          "short_interest": {
+            "points": null,
+            "max": 5
+          },
+          "trend": {
+            "points": null,
+            "max": 6
+          },
+          "technical_confirmation": {
+            "points": null,
+            "max": 6
+          }
+        },
+        "freshness_hours": 71.2,
+        "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
+        "cluster_insiders_10d": 1,
+        "management_cluster_10d": 0,
+        "cluster_value_10d": 713641.56,
+        "risk_status": "PASS",
+        "risk_flags": [],
+        "price_vs_insider_pct": null,
         "verdict": "DÜŞÜK ÖNCELİK"
       }
     },
@@ -6398,7 +6219,7 @@
         "sma20": 0.7676,
         "sma50": 0.962,
         "atr14_pct": 15.23,
-        "avg_dollar_volume_20d": 17897.23,
+        "avg_dollar_volume_20d": 17900.89,
         "volume_ratio_20d": 0.47,
         "trend": "bearish",
         "technical_confirmation": "unconfirmed",
@@ -6457,7 +6278,7 @@
             "max": 6
           }
         },
-        "freshness_hours": 90.3,
+        "freshness_hours": 95.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 1,
         "management_cluster_10d": 1,
@@ -6474,54 +6295,41 @@
       }
     },
     {
-      "id": "xoomar:XFLT|SPENCE JOHN YOGI|2026-12-21|1000.0000|14.3300",
-      "source_key": "XFLT|SPENCE JOHN YOGI|2026-12-21|1000.0000|14.3300",
+      "id": "xoomar:AGIG|GILLESPIE EDWARD OLIVER|2026-12-22|9600.0000|0.6480",
+      "source_key": "AGIG|GILLESPIE EDWARD OLIVER|2026-12-22|9600.0000|0.6480",
       "accession": null,
-      "ticker": "XFLT",
-      "issuer": "XAI Octagon Floating Rate & Alt",
+      "ticker": "AGIG",
+      "issuer": "AGIG",
       "issuer_cik": null,
-      "insider": "Spence John Yogi",
-      "insider_cik": "Spence John Yogi",
-      "role": "Officer",
-      "officer_title": "Vice President",
-      "role_points": 9,
+      "insider": "Gillespie Edward Oliver",
+      "insider_cik": "Gillespie Edward Oliver",
+      "role": "CEO / President",
+      "officer_title": "Chief Executive Officer",
+      "role_points": 12,
       "is_entity": false,
-      "transaction_date": "2026-12-21",
+      "transaction_date": "2026-12-22",
       "filed_at": null,
-      "shares": 1000.0,
-      "avg_price": 14.33,
-      "value_usd": 14330.0,
-      "post_shares": 117357.0,
-      "prior_shares_est": 116357.0,
-      "position_increase_pct": 0.86,
+      "shares": 9600.0,
+      "avg_price": 0.648,
+      "value_usd": 6220.8,
+      "post_shares": 239875.0,
+      "prior_shares_est": 230275.0,
+      "position_increase_pct": 4.17,
       "new_position": false,
       "transaction_count": 1,
-      "source_url": "https://xoomar.com/markets/insiders/xflt",
-      "sec_url": "https://xoomar.com/markets/insiders/xflt",
+      "source_url": "https://xoomar.com/markets/insiders/agig",
+      "sec_url": "https://xoomar.com/markets/insiders/agig",
       "source_rule": "Xoomar SEC-derived Form 4: txCode=P and isOpenMarket=true",
       "discovery_source": "Xoomar",
       "freshness_basis": "transaction_date_proxy",
       "possible_private_placement": false,
-      "market": {
-        "price": 14.67,
-        "sma20": 15.39,
-        "sma50": 15.974,
-        "atr14_pct": 2.4,
-        "avg_dollar_volume_20d": 958636.82,
-        "volume_ratio_20d": 0.66,
-        "trend": "bearish",
-        "technical_confirmation": "unconfirmed",
-        "market_cap": 223437069.44,
-        "name": "XAI Octagon Floating Rate & Alt",
-        "spread_pct": 0.273,
-        "short_float_pct": 0.27
-      },
+      "market": {},
       "conviction": {
-        "score": 32,
-        "data_completeness_pct": 95,
+        "score": 33,
+        "data_completeness_pct": 58,
         "components": {
           "insider_role": {
-            "points": 9,
+            "points": 12,
             "max": 12
           },
           "purchase_value": {
@@ -6542,92 +6350,77 @@
             "proxy": true
           },
           "market_cap": {
-            "points": 7,
+            "points": null,
             "max": 7
           },
           "dollar_volume": {
-            "points": 0,
+            "points": null,
             "max": 8
           },
           "spread": {
-            "points": 4,
+            "points": null,
             "max": 5
           },
           "short_interest": {
-            "points": 3,
+            "points": null,
             "max": 5
           },
           "trend": {
-            "points": 0,
+            "points": null,
             "max": 6
           },
           "technical_confirmation": {
-            "points": 0,
+            "points": null,
             "max": 6
           }
         },
-        "freshness_hours": 90.3,
+        "freshness_hours": 71.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 1,
         "management_cluster_10d": 1,
-        "cluster_value_10d": 14330.0,
-        "risk_status": "WARN",
-        "risk_flags": [
-          "Mevcut trend aşağı"
-        ],
-        "price_vs_insider_pct": 2.37,
+        "cluster_value_10d": 6220.8,
+        "risk_status": "PASS",
+        "risk_flags": [],
+        "price_vs_insider_pct": null,
         "verdict": "DÜŞÜK ÖNCELİK"
       }
     },
     {
-      "id": "xoomar:CIVB|WEAKS NATHAN E|2026-12-21|500.0000|24.5650",
-      "source_key": "CIVB|WEAKS NATHAN E|2026-12-21|500.0000|24.5650",
+      "id": "xoomar:PUSA|FOX ANDREW SCOTT|2026-12-22|2500.0000|2.1500",
+      "source_key": "PUSA|FOX ANDREW SCOTT|2026-12-22|2500.0000|2.1500",
       "accession": null,
-      "ticker": "CIVB",
-      "issuer": "Civista Bancshares, Inc.",
+      "ticker": "PUSA",
+      "issuer": "PUSA",
       "issuer_cik": null,
-      "insider": "Weaks Nathan E",
-      "insider_cik": "Weaks Nathan E",
-      "role": "Director",
-      "officer_title": "Subsidiary Director",
-      "role_points": 8,
+      "insider": "Fox Andrew Scott",
+      "insider_cik": "Fox Andrew Scott",
+      "role": "CEO / President",
+      "officer_title": "CHIEF EXECUTIVE OFFICER",
+      "role_points": 12,
       "is_entity": false,
-      "transaction_date": "2026-12-21",
+      "transaction_date": "2026-12-22",
       "filed_at": null,
-      "shares": 500.0,
-      "avg_price": 24.565,
-      "value_usd": 12282.5,
-      "post_shares": null,
-      "prior_shares_est": null,
-      "position_increase_pct": null,
+      "shares": 2500.0,
+      "avg_price": 2.15,
+      "value_usd": 5375.0,
+      "post_shares": 17648104.0,
+      "prior_shares_est": 17645604.0,
+      "position_increase_pct": 0.01,
       "new_position": false,
       "transaction_count": 1,
-      "source_url": "https://xoomar.com/markets/insiders/civb",
-      "sec_url": "https://xoomar.com/markets/insiders/civb",
+      "source_url": "https://xoomar.com/markets/insiders/pusa",
+      "sec_url": "https://xoomar.com/markets/insiders/pusa",
       "source_rule": "Xoomar SEC-derived Form 4: txCode=P and isOpenMarket=true",
       "discovery_source": "Xoomar",
       "freshness_basis": "transaction_date_proxy",
       "possible_private_placement": false,
-      "market": {
-        "price": 24.69,
-        "sma20": 25.4165,
-        "sma50": 26.9842,
-        "atr14_pct": 3.71,
-        "avg_dollar_volume_20d": 3808921.49,
-        "volume_ratio_20d": 0.38,
-        "trend": "bearish",
-        "technical_confirmation": "unconfirmed",
-        "market_cap": 510307177.17,
-        "name": "Civista Bancshares, Inc.",
-        "spread_pct": 55.585,
-        "short_float_pct": 2.5
-      },
+      "market": {},
       "conviction": {
-        "score": 32,
-        "data_completeness_pct": 83,
+        "score": 33,
+        "data_completeness_pct": 58,
         "components": {
           "insider_role": {
-            "points": 8,
+            "points": 12,
             "max": 12
           },
           "purchase_value": {
@@ -6635,7 +6428,7 @@
             "max": 15
           },
           "position_increase": {
-            "points": null,
+            "points": 2,
             "max": 12
           },
           "cluster_buying": {
@@ -6648,41 +6441,130 @@
             "proxy": true
           },
           "market_cap": {
-            "points": 7,
+            "points": null,
             "max": 7
           },
           "dollar_volume": {
-            "points": 3,
+            "points": null,
             "max": 8
           },
           "spread": {
-            "points": 0,
+            "points": null,
             "max": 5
           },
           "short_interest": {
-            "points": 3,
+            "points": null,
             "max": 5
           },
           "trend": {
-            "points": 0,
+            "points": null,
             "max": 6
           },
           "technical_confirmation": {
-            "points": 0,
+            "points": null,
             "max": 6
           }
         },
-        "freshness_hours": 90.3,
+        "freshness_hours": 71.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 1,
         "management_cluster_10d": 1,
-        "cluster_value_10d": 12282.5,
-        "risk_status": "BLOCK",
-        "risk_flags": [
-          "Spread %2.5 üzerinde"
-        ],
-        "price_vs_insider_pct": 0.51,
-        "verdict": "RİSKLİ / ELE"
+        "cluster_value_10d": 5375.0,
+        "risk_status": "PASS",
+        "risk_flags": [],
+        "price_vs_insider_pct": null,
+        "verdict": "DÜŞÜK ÖNCELİK"
+      }
+    },
+    {
+      "id": "xoomar:ACCS|POLLARD WESLEY T|2026-12-21|1200.0000|3.9900",
+      "source_key": "ACCS|POLLARD WESLEY T|2026-12-21|1200.0000|3.9900",
+      "accession": null,
+      "ticker": "ACCS",
+      "issuer": "ACCS",
+      "issuer_cik": null,
+      "insider": "Pollard Wesley T",
+      "insider_cik": "Pollard Wesley T",
+      "role": "Director",
+      "officer_title": "Director",
+      "role_points": 8,
+      "is_entity": false,
+      "transaction_date": "2026-12-21",
+      "filed_at": null,
+      "shares": 1200.0,
+      "avg_price": 3.99,
+      "value_usd": 4788.0,
+      "post_shares": 17891.0,
+      "prior_shares_est": 16691.0,
+      "position_increase_pct": 7.19,
+      "new_position": false,
+      "transaction_count": 1,
+      "source_url": "https://xoomar.com/markets/insiders/accs",
+      "sec_url": "https://xoomar.com/markets/insiders/accs",
+      "source_rule": "Xoomar SEC-derived Form 4: txCode=P and isOpenMarket=true",
+      "discovery_source": "Xoomar",
+      "freshness_basis": "transaction_date_proxy",
+      "possible_private_placement": false,
+      "market": {},
+      "conviction": {
+        "score": 32,
+        "data_completeness_pct": 58,
+        "components": {
+          "insider_role": {
+            "points": 8,
+            "max": 12
+          },
+          "purchase_value": {
+            "points": 1,
+            "max": 15
+          },
+          "position_increase": {
+            "points": 5,
+            "max": 12
+          },
+          "cluster_buying": {
+            "points": 0,
+            "max": 14
+          },
+          "filing_freshness": {
+            "points": 6,
+            "max": 10,
+            "proxy": true
+          },
+          "market_cap": {
+            "points": null,
+            "max": 7
+          },
+          "dollar_volume": {
+            "points": null,
+            "max": 8
+          },
+          "spread": {
+            "points": null,
+            "max": 5
+          },
+          "short_interest": {
+            "points": null,
+            "max": 5
+          },
+          "trend": {
+            "points": null,
+            "max": 6
+          },
+          "technical_confirmation": {
+            "points": null,
+            "max": 6
+          }
+        },
+        "freshness_hours": 95.2,
+        "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
+        "cluster_insiders_10d": 1,
+        "management_cluster_10d": 1,
+        "cluster_value_10d": 4788.0,
+        "risk_status": "PASS",
+        "risk_flags": [],
+        "price_vs_insider_pct": null,
+        "verdict": "DÜŞÜK ÖNCELİK"
       }
     },
     {
@@ -6765,7 +6647,7 @@
             "max": 6
           }
         },
-        "freshness_hours": 66.3,
+        "freshness_hours": 71.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 1,
         "management_cluster_10d": 0,
@@ -6856,7 +6738,7 @@
             "max": 6
           }
         },
-        "freshness_hours": 66.3,
+        "freshness_hours": 71.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 1,
         "management_cluster_10d": 0,
@@ -6868,153 +6750,47 @@
       }
     },
     {
-      "id": "xoomar:LND|ELSZTAIN ALEJANDRO GUSTAVO|2026-12-23|13381.0000|2.8246",
-      "source_key": "LND|ELSZTAIN ALEJANDRO GUSTAVO|2026-12-23|13381.0000|2.8246",
+      "id": "xoomar:CIVB|WEAKS NATHAN E|2026-12-21|500.0000|24.5650",
+      "source_key": "CIVB|WEAKS NATHAN E|2026-12-21|500.0000|24.5650",
       "accession": null,
-      "ticker": "LND",
-      "issuer": "Brasilagro Brazilian Agric Real",
+      "ticker": "CIVB",
+      "issuer": "Civista Bancshares, Inc.",
       "issuer_cik": null,
-      "insider": "Elsztain Alejandro Gustavo",
-      "insider_cik": "Elsztain Alejandro Gustavo",
+      "insider": "Weaks Nathan E",
+      "insider_cik": "Weaks Nathan E",
       "role": "Director",
-      "officer_title": "Director",
+      "officer_title": "Subsidiary Director",
       "role_points": 8,
       "is_entity": false,
-      "transaction_date": "2026-12-23",
+      "transaction_date": "2026-12-21",
       "filed_at": null,
-      "shares": 13381.0,
-      "avg_price": 2.8246,
-      "value_usd": 37795.97,
-      "post_shares": 842346.0,
-      "prior_shares_est": 828965.0,
-      "position_increase_pct": 1.61,
+      "shares": 500.0,
+      "avg_price": 24.565,
+      "value_usd": 12282.5,
+      "post_shares": 11783.0,
+      "prior_shares_est": 11283.0,
+      "position_increase_pct": 4.43,
       "new_position": false,
       "transaction_count": 1,
-      "source_url": "https://xoomar.com/markets/insiders/lnd",
-      "sec_url": "https://xoomar.com/markets/insiders/lnd",
+      "source_url": "https://xoomar.com/markets/insiders/civb",
+      "sec_url": "https://xoomar.com/markets/insiders/civb",
       "source_rule": "Xoomar SEC-derived Form 4: txCode=P and isOpenMarket=true",
       "discovery_source": "Xoomar",
       "freshness_basis": "transaction_date_proxy",
       "possible_private_placement": false,
       "market": {
-        "price": 2.79,
-        "sma20": 2.8325,
-        "sma50": 3.0684,
-        "atr14_pct": 3.53,
-        "avg_dollar_volume_20d": 188494.87,
-        "volume_ratio_20d": 0.26,
+        "price": 24.69,
+        "sma20": 25.4165,
+        "sma50": 26.9842,
+        "atr14_pct": 3.71,
+        "avg_dollar_volume_20d": 3808927.67,
+        "volume_ratio_20d": 0.38,
         "trend": "bearish",
         "technical_confirmation": "unconfirmed",
-        "market_cap": 277927121.23,
-        "name": "Brasilagro Brazilian Agric Real",
-        "spread_pct": 0.717,
-        "short_float_pct": 0.12
-      },
-      "conviction": {
-        "score": 31,
-        "data_completeness_pct": 95,
-        "components": {
-          "insider_role": {
-            "points": 8,
-            "max": 12
-          },
-          "purchase_value": {
-            "points": 1,
-            "max": 15
-          },
-          "position_increase": {
-            "points": 2,
-            "max": 12
-          },
-          "cluster_buying": {
-            "points": 0,
-            "max": 14
-          },
-          "filing_freshness": {
-            "points": 7,
-            "max": 10,
-            "proxy": true
-          },
-          "market_cap": {
-            "points": 7,
-            "max": 7
-          },
-          "dollar_volume": {
-            "points": 0,
-            "max": 8
-          },
-          "spread": {
-            "points": 3,
-            "max": 5
-          },
-          "short_interest": {
-            "points": 3,
-            "max": 5
-          },
-          "trend": {
-            "points": 0,
-            "max": 6
-          },
-          "technical_confirmation": {
-            "points": 0,
-            "max": 6
-          }
-        },
-        "freshness_hours": 42.3,
-        "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
-        "cluster_insiders_10d": 1,
-        "management_cluster_10d": 1,
-        "cluster_value_10d": 106864.69,
-        "risk_status": "BLOCK",
-        "risk_flags": [
-          "20g dolar hacmi $0.5M altında"
-        ],
-        "price_vs_insider_pct": -1.22,
-        "verdict": "RİSKLİ / ELE"
-      }
-    },
-    {
-      "id": "xoomar:LND|ELSZTAIN ALEJANDRO GUSTAVO|2026-12-22|15189.0000|2.8257",
-      "source_key": "LND|ELSZTAIN ALEJANDRO GUSTAVO|2026-12-22|15189.0000|2.8257",
-      "accession": null,
-      "ticker": "LND",
-      "issuer": "Brasilagro Brazilian Agric Real",
-      "issuer_cik": null,
-      "insider": "Elsztain Alejandro Gustavo",
-      "insider_cik": "Elsztain Alejandro Gustavo",
-      "role": "Director",
-      "officer_title": "Director",
-      "role_points": 8,
-      "is_entity": false,
-      "transaction_date": "2026-12-22",
-      "filed_at": null,
-      "shares": 15189.0,
-      "avg_price": 2.8257,
-      "value_usd": 42919.56,
-      "post_shares": 828965.0,
-      "prior_shares_est": 813776.0,
-      "position_increase_pct": 1.87,
-      "new_position": false,
-      "transaction_count": 1,
-      "source_url": "https://xoomar.com/markets/insiders/lnd",
-      "sec_url": "https://xoomar.com/markets/insiders/lnd",
-      "source_rule": "Xoomar SEC-derived Form 4: txCode=P and isOpenMarket=true",
-      "discovery_source": "Xoomar",
-      "freshness_basis": "transaction_date_proxy",
-      "possible_private_placement": false,
-      "market": {
-        "price": 2.79,
-        "sma20": 2.8325,
-        "sma50": 3.0684,
-        "atr14_pct": 3.53,
-        "avg_dollar_volume_20d": 188494.87,
-        "volume_ratio_20d": 0.26,
-        "trend": "bearish",
-        "technical_confirmation": "unconfirmed",
-        "market_cap": 277927121.23,
-        "name": "Brasilagro Brazilian Agric Real",
-        "spread_pct": 0.717,
-        "short_float_pct": 0.12
+        "market_cap": 510307177.17,
+        "name": "Civista Bancshares, Inc.",
+        "spread_pct": 55.585,
+        "short_float_pct": 2.5
       },
       "conviction": {
         "score": 30,
@@ -7046,11 +6822,11 @@
             "max": 7
           },
           "dollar_volume": {
-            "points": 0,
+            "points": 3,
             "max": 8
           },
           "spread": {
-            "points": 3,
+            "points": 0,
             "max": 5
           },
           "short_interest": {
@@ -7066,305 +6842,17 @@
             "max": 6
           }
         },
-        "freshness_hours": 66.3,
+        "freshness_hours": 95.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 1,
         "management_cluster_10d": 1,
-        "cluster_value_10d": 106864.69,
+        "cluster_value_10d": 12282.5,
         "risk_status": "BLOCK",
         "risk_flags": [
-          "20g dolar hacmi $0.5M altında"
+          "Spread %2.5 üzerinde"
         ],
-        "price_vs_insider_pct": -1.26,
+        "price_vs_insider_pct": 0.51,
         "verdict": "RİSKLİ / ELE"
-      }
-    },
-    {
-      "id": "xoomar:LND|ELSZTAIN ALEJANDRO GUSTAVO|2026-12-21|9200.0000|2.8423",
-      "source_key": "LND|ELSZTAIN ALEJANDRO GUSTAVO|2026-12-21|9200.0000|2.8423",
-      "accession": null,
-      "ticker": "LND",
-      "issuer": "Brasilagro Brazilian Agric Real",
-      "issuer_cik": null,
-      "insider": "Elsztain Alejandro Gustavo",
-      "insider_cik": "Elsztain Alejandro Gustavo",
-      "role": "Director",
-      "officer_title": "Director",
-      "role_points": 8,
-      "is_entity": false,
-      "transaction_date": "2026-12-21",
-      "filed_at": null,
-      "shares": 9200.0,
-      "avg_price": 2.8423,
-      "value_usd": 26149.16,
-      "post_shares": 813776.0,
-      "prior_shares_est": 804576.0,
-      "position_increase_pct": 1.14,
-      "new_position": false,
-      "transaction_count": 1,
-      "source_url": "https://xoomar.com/markets/insiders/lnd",
-      "sec_url": "https://xoomar.com/markets/insiders/lnd",
-      "source_rule": "Xoomar SEC-derived Form 4: txCode=P and isOpenMarket=true",
-      "discovery_source": "Xoomar",
-      "freshness_basis": "transaction_date_proxy",
-      "possible_private_placement": false,
-      "market": {
-        "price": 2.79,
-        "sma20": 2.8325,
-        "sma50": 3.0684,
-        "atr14_pct": 3.53,
-        "avg_dollar_volume_20d": 188494.87,
-        "volume_ratio_20d": 0.26,
-        "trend": "bearish",
-        "technical_confirmation": "unconfirmed",
-        "market_cap": 277927121.23,
-        "name": "Brasilagro Brazilian Agric Real",
-        "spread_pct": 0.717,
-        "short_float_pct": 0.12
-      },
-      "conviction": {
-        "score": 30,
-        "data_completeness_pct": 95,
-        "components": {
-          "insider_role": {
-            "points": 8,
-            "max": 12
-          },
-          "purchase_value": {
-            "points": 1,
-            "max": 15
-          },
-          "position_increase": {
-            "points": 2,
-            "max": 12
-          },
-          "cluster_buying": {
-            "points": 0,
-            "max": 14
-          },
-          "filing_freshness": {
-            "points": 6,
-            "max": 10,
-            "proxy": true
-          },
-          "market_cap": {
-            "points": 7,
-            "max": 7
-          },
-          "dollar_volume": {
-            "points": 0,
-            "max": 8
-          },
-          "spread": {
-            "points": 3,
-            "max": 5
-          },
-          "short_interest": {
-            "points": 3,
-            "max": 5
-          },
-          "trend": {
-            "points": 0,
-            "max": 6
-          },
-          "technical_confirmation": {
-            "points": 0,
-            "max": 6
-          }
-        },
-        "freshness_hours": 90.3,
-        "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
-        "cluster_insiders_10d": 1,
-        "management_cluster_10d": 1,
-        "cluster_value_10d": 106864.69,
-        "risk_status": "BLOCK",
-        "risk_flags": [
-          "20g dolar hacmi $0.5M altında"
-        ],
-        "price_vs_insider_pct": -1.84,
-        "verdict": "RİSKLİ / ELE"
-      }
-    },
-    {
-      "id": "xoomar:OWLS|WANG HSIANG CHIH|2026-12-21|10000.0000|0.5211",
-      "source_key": "OWLS|WANG HSIANG CHIH|2026-12-21|10000.0000|0.5211",
-      "accession": null,
-      "ticker": "OWLS",
-      "issuer": "OWLS",
-      "issuer_cik": null,
-      "insider": "WANG HSIANG CHIH",
-      "insider_cik": "WANG HSIANG CHIH",
-      "role": "Director",
-      "officer_title": "Director",
-      "role_points": 8,
-      "is_entity": false,
-      "transaction_date": "2026-12-21",
-      "filed_at": null,
-      "shares": 10000.0,
-      "avg_price": 0.5211,
-      "value_usd": 5211.0,
-      "post_shares": null,
-      "prior_shares_est": null,
-      "position_increase_pct": null,
-      "new_position": false,
-      "transaction_count": 1,
-      "source_url": "https://xoomar.com/markets/insiders/owls",
-      "sec_url": "https://xoomar.com/markets/insiders/owls",
-      "source_rule": "Xoomar SEC-derived Form 4: txCode=P and isOpenMarket=true",
-      "discovery_source": "Xoomar",
-      "freshness_basis": "transaction_date_proxy",
-      "possible_private_placement": false,
-      "market": {},
-      "conviction": {
-        "score": 29,
-        "data_completeness_pct": 46,
-        "components": {
-          "insider_role": {
-            "points": 8,
-            "max": 12
-          },
-          "purchase_value": {
-            "points": 1,
-            "max": 15
-          },
-          "position_increase": {
-            "points": null,
-            "max": 12
-          },
-          "cluster_buying": {
-            "points": 0,
-            "max": 14
-          },
-          "filing_freshness": {
-            "points": 6,
-            "max": 10,
-            "proxy": true
-          },
-          "market_cap": {
-            "points": null,
-            "max": 7
-          },
-          "dollar_volume": {
-            "points": null,
-            "max": 8
-          },
-          "spread": {
-            "points": null,
-            "max": 5
-          },
-          "short_interest": {
-            "points": null,
-            "max": 5
-          },
-          "trend": {
-            "points": null,
-            "max": 6
-          },
-          "technical_confirmation": {
-            "points": null,
-            "max": 6
-          }
-        },
-        "freshness_hours": 90.3,
-        "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
-        "cluster_insiders_10d": 1,
-        "management_cluster_10d": 1,
-        "cluster_value_10d": 5211.0,
-        "risk_status": "PASS",
-        "risk_flags": [],
-        "price_vs_insider_pct": null,
-        "verdict": "DÜŞÜK ÖNCELİK"
-      }
-    },
-    {
-      "id": "xoomar:ACCS|POLLARD WESLEY T|2026-12-21|1200.0000|3.9900",
-      "source_key": "ACCS|POLLARD WESLEY T|2026-12-21|1200.0000|3.9900",
-      "accession": null,
-      "ticker": "ACCS",
-      "issuer": "ACCS",
-      "issuer_cik": null,
-      "insider": "Pollard Wesley T",
-      "insider_cik": "Pollard Wesley T",
-      "role": "Director",
-      "officer_title": "Director",
-      "role_points": 8,
-      "is_entity": false,
-      "transaction_date": "2026-12-21",
-      "filed_at": null,
-      "shares": 1200.0,
-      "avg_price": 3.99,
-      "value_usd": 4788.0,
-      "post_shares": null,
-      "prior_shares_est": null,
-      "position_increase_pct": null,
-      "new_position": false,
-      "transaction_count": 1,
-      "source_url": "https://xoomar.com/markets/insiders/accs",
-      "sec_url": "https://xoomar.com/markets/insiders/accs",
-      "source_rule": "Xoomar SEC-derived Form 4: txCode=P and isOpenMarket=true",
-      "discovery_source": "Xoomar",
-      "freshness_basis": "transaction_date_proxy",
-      "possible_private_placement": false,
-      "market": {},
-      "conviction": {
-        "score": 29,
-        "data_completeness_pct": 46,
-        "components": {
-          "insider_role": {
-            "points": 8,
-            "max": 12
-          },
-          "purchase_value": {
-            "points": 1,
-            "max": 15
-          },
-          "position_increase": {
-            "points": null,
-            "max": 12
-          },
-          "cluster_buying": {
-            "points": 0,
-            "max": 14
-          },
-          "filing_freshness": {
-            "points": 6,
-            "max": 10,
-            "proxy": true
-          },
-          "market_cap": {
-            "points": null,
-            "max": 7
-          },
-          "dollar_volume": {
-            "points": null,
-            "max": 8
-          },
-          "spread": {
-            "points": null,
-            "max": 5
-          },
-          "short_interest": {
-            "points": null,
-            "max": 5
-          },
-          "trend": {
-            "points": null,
-            "max": 6
-          },
-          "technical_confirmation": {
-            "points": null,
-            "max": 6
-          }
-        },
-        "freshness_hours": 90.3,
-        "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
-        "cluster_insiders_10d": 1,
-        "management_cluster_10d": 1,
-        "cluster_value_10d": 4788.0,
-        "risk_status": "PASS",
-        "risk_flags": [],
-        "price_vs_insider_pct": null,
-        "verdict": "DÜŞÜK ÖNCELİK"
       }
     },
     {
@@ -7447,7 +6935,7 @@
             "max": 6
           }
         },
-        "freshness_hours": 90.3,
+        "freshness_hours": 95.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 1,
         "management_cluster_10d": 1,
@@ -7456,6 +6944,434 @@
         "risk_flags": [],
         "price_vs_insider_pct": null,
         "verdict": "DÜŞÜK ÖNCELİK"
+      }
+    },
+    {
+      "id": "xoomar:LND|ELSZTAIN ALEJANDRO GUSTAVO|2026-12-23|13381.0000|2.8246",
+      "source_key": "LND|ELSZTAIN ALEJANDRO GUSTAVO|2026-12-23|13381.0000|2.8246",
+      "accession": null,
+      "ticker": "LND",
+      "issuer": "Brasilagro Brazilian Agric Real",
+      "issuer_cik": null,
+      "insider": "Elsztain Alejandro Gustavo",
+      "insider_cik": "Elsztain Alejandro Gustavo",
+      "role": "Director",
+      "officer_title": "Director",
+      "role_points": 8,
+      "is_entity": false,
+      "transaction_date": "2026-12-23",
+      "filed_at": null,
+      "shares": 13381.0,
+      "avg_price": 2.8246,
+      "value_usd": 37795.97,
+      "post_shares": 842346.0,
+      "prior_shares_est": 828965.0,
+      "position_increase_pct": 1.61,
+      "new_position": false,
+      "transaction_count": 1,
+      "source_url": "https://xoomar.com/markets/insiders/lnd",
+      "sec_url": "https://xoomar.com/markets/insiders/lnd",
+      "source_rule": "Xoomar SEC-derived Form 4: txCode=P and isOpenMarket=true",
+      "discovery_source": "Xoomar",
+      "freshness_basis": "transaction_date_proxy",
+      "possible_private_placement": false,
+      "market": {
+        "price": 2.77,
+        "sma20": 2.8315,
+        "sma50": 3.068,
+        "atr14_pct": 3.56,
+        "avg_dollar_volume_20d": 188478.04,
+        "volume_ratio_20d": 0.26,
+        "trend": "bearish",
+        "technical_confirmation": "unconfirmed",
+        "market_cap": 275934813.99,
+        "name": "Brasilagro Brazilian Agric Real",
+        "spread_pct": 12.274,
+        "short_float_pct": 0.12
+      },
+      "conviction": {
+        "score": 28,
+        "data_completeness_pct": 95,
+        "components": {
+          "insider_role": {
+            "points": 8,
+            "max": 12
+          },
+          "purchase_value": {
+            "points": 1,
+            "max": 15
+          },
+          "position_increase": {
+            "points": 2,
+            "max": 12
+          },
+          "cluster_buying": {
+            "points": 0,
+            "max": 14
+          },
+          "filing_freshness": {
+            "points": 7,
+            "max": 10,
+            "proxy": true
+          },
+          "market_cap": {
+            "points": 7,
+            "max": 7
+          },
+          "dollar_volume": {
+            "points": 0,
+            "max": 8
+          },
+          "spread": {
+            "points": 0,
+            "max": 5
+          },
+          "short_interest": {
+            "points": 3,
+            "max": 5
+          },
+          "trend": {
+            "points": 0,
+            "max": 6
+          },
+          "technical_confirmation": {
+            "points": 0,
+            "max": 6
+          }
+        },
+        "freshness_hours": 47.2,
+        "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
+        "cluster_insiders_10d": 1,
+        "management_cluster_10d": 1,
+        "cluster_value_10d": 106864.69,
+        "risk_status": "BLOCK",
+        "risk_flags": [
+          "20g dolar hacmi $0.5M altında",
+          "Spread %2.5 üzerinde"
+        ],
+        "price_vs_insider_pct": -1.93,
+        "verdict": "RİSKLİ / ELE"
+      }
+    },
+    {
+      "id": "xoomar:XFLT|SPENCE JOHN YOGI|2026-12-21|1000.0000|14.3300",
+      "source_key": "XFLT|SPENCE JOHN YOGI|2026-12-21|1000.0000|14.3300",
+      "accession": null,
+      "ticker": "XFLT",
+      "issuer": "XAI Octagon Floating Rate & Alt",
+      "issuer_cik": null,
+      "insider": "Spence John Yogi",
+      "insider_cik": "Spence John Yogi",
+      "role": "Officer",
+      "officer_title": "Vice President",
+      "role_points": 9,
+      "is_entity": false,
+      "transaction_date": "2026-12-21",
+      "filed_at": null,
+      "shares": 1000.0,
+      "avg_price": 14.33,
+      "value_usd": 14330.0,
+      "post_shares": 117357.0,
+      "prior_shares_est": 116357.0,
+      "position_increase_pct": 0.86,
+      "new_position": false,
+      "transaction_count": 1,
+      "source_url": "https://xoomar.com/markets/insiders/xflt",
+      "sec_url": "https://xoomar.com/markets/insiders/xflt",
+      "source_rule": "Xoomar SEC-derived Form 4: txCode=P and isOpenMarket=true",
+      "discovery_source": "Xoomar",
+      "freshness_basis": "transaction_date_proxy",
+      "possible_private_placement": false,
+      "market": {
+        "price": 14.66,
+        "sma20": 15.3895,
+        "sma50": 15.9738,
+        "atr14_pct": 2.38,
+        "avg_dollar_volume_20d": 958624.88,
+        "volume_ratio_20d": 0.66,
+        "trend": "bearish",
+        "technical_confirmation": "unconfirmed",
+        "market_cap": 223284757.12,
+        "name": "XAI Octagon Floating Rate & Alt",
+        "spread_pct": 2.497,
+        "short_float_pct": 0.27
+      },
+      "conviction": {
+        "score": 28,
+        "data_completeness_pct": 95,
+        "components": {
+          "insider_role": {
+            "points": 9,
+            "max": 12
+          },
+          "purchase_value": {
+            "points": 1,
+            "max": 15
+          },
+          "position_increase": {
+            "points": 2,
+            "max": 12
+          },
+          "cluster_buying": {
+            "points": 0,
+            "max": 14
+          },
+          "filing_freshness": {
+            "points": 6,
+            "max": 10,
+            "proxy": true
+          },
+          "market_cap": {
+            "points": 7,
+            "max": 7
+          },
+          "dollar_volume": {
+            "points": 0,
+            "max": 8
+          },
+          "spread": {
+            "points": 0,
+            "max": 5
+          },
+          "short_interest": {
+            "points": 3,
+            "max": 5
+          },
+          "trend": {
+            "points": 0,
+            "max": 6
+          },
+          "technical_confirmation": {
+            "points": 0,
+            "max": 6
+          }
+        },
+        "freshness_hours": 95.2,
+        "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
+        "cluster_insiders_10d": 1,
+        "management_cluster_10d": 1,
+        "cluster_value_10d": 14330.0,
+        "risk_status": "WARN",
+        "risk_flags": [
+          "Spread geniş",
+          "Mevcut trend aşağı"
+        ],
+        "price_vs_insider_pct": 2.3,
+        "verdict": "DÜŞÜK ÖNCELİK"
+      }
+    },
+    {
+      "id": "xoomar:LND|ELSZTAIN ALEJANDRO GUSTAVO|2026-12-22|15189.0000|2.8257",
+      "source_key": "LND|ELSZTAIN ALEJANDRO GUSTAVO|2026-12-22|15189.0000|2.8257",
+      "accession": null,
+      "ticker": "LND",
+      "issuer": "Brasilagro Brazilian Agric Real",
+      "issuer_cik": null,
+      "insider": "Elsztain Alejandro Gustavo",
+      "insider_cik": "Elsztain Alejandro Gustavo",
+      "role": "Director",
+      "officer_title": "Director",
+      "role_points": 8,
+      "is_entity": false,
+      "transaction_date": "2026-12-22",
+      "filed_at": null,
+      "shares": 15189.0,
+      "avg_price": 2.8257,
+      "value_usd": 42919.56,
+      "post_shares": 828965.0,
+      "prior_shares_est": 813776.0,
+      "position_increase_pct": 1.87,
+      "new_position": false,
+      "transaction_count": 1,
+      "source_url": "https://xoomar.com/markets/insiders/lnd",
+      "sec_url": "https://xoomar.com/markets/insiders/lnd",
+      "source_rule": "Xoomar SEC-derived Form 4: txCode=P and isOpenMarket=true",
+      "discovery_source": "Xoomar",
+      "freshness_basis": "transaction_date_proxy",
+      "possible_private_placement": false,
+      "market": {
+        "price": 2.77,
+        "sma20": 2.8315,
+        "sma50": 3.068,
+        "atr14_pct": 3.56,
+        "avg_dollar_volume_20d": 188478.04,
+        "volume_ratio_20d": 0.26,
+        "trend": "bearish",
+        "technical_confirmation": "unconfirmed",
+        "market_cap": 275934813.99,
+        "name": "Brasilagro Brazilian Agric Real",
+        "spread_pct": 12.274,
+        "short_float_pct": 0.12
+      },
+      "conviction": {
+        "score": 27,
+        "data_completeness_pct": 95,
+        "components": {
+          "insider_role": {
+            "points": 8,
+            "max": 12
+          },
+          "purchase_value": {
+            "points": 1,
+            "max": 15
+          },
+          "position_increase": {
+            "points": 2,
+            "max": 12
+          },
+          "cluster_buying": {
+            "points": 0,
+            "max": 14
+          },
+          "filing_freshness": {
+            "points": 6,
+            "max": 10,
+            "proxy": true
+          },
+          "market_cap": {
+            "points": 7,
+            "max": 7
+          },
+          "dollar_volume": {
+            "points": 0,
+            "max": 8
+          },
+          "spread": {
+            "points": 0,
+            "max": 5
+          },
+          "short_interest": {
+            "points": 3,
+            "max": 5
+          },
+          "trend": {
+            "points": 0,
+            "max": 6
+          },
+          "technical_confirmation": {
+            "points": 0,
+            "max": 6
+          }
+        },
+        "freshness_hours": 71.2,
+        "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
+        "cluster_insiders_10d": 1,
+        "management_cluster_10d": 1,
+        "cluster_value_10d": 106864.69,
+        "risk_status": "BLOCK",
+        "risk_flags": [
+          "20g dolar hacmi $0.5M altında",
+          "Spread %2.5 üzerinde"
+        ],
+        "price_vs_insider_pct": -1.97,
+        "verdict": "RİSKLİ / ELE"
+      }
+    },
+    {
+      "id": "xoomar:LND|ELSZTAIN ALEJANDRO GUSTAVO|2026-12-21|9200.0000|2.8423",
+      "source_key": "LND|ELSZTAIN ALEJANDRO GUSTAVO|2026-12-21|9200.0000|2.8423",
+      "accession": null,
+      "ticker": "LND",
+      "issuer": "Brasilagro Brazilian Agric Real",
+      "issuer_cik": null,
+      "insider": "Elsztain Alejandro Gustavo",
+      "insider_cik": "Elsztain Alejandro Gustavo",
+      "role": "Director",
+      "officer_title": "Director",
+      "role_points": 8,
+      "is_entity": false,
+      "transaction_date": "2026-12-21",
+      "filed_at": null,
+      "shares": 9200.0,
+      "avg_price": 2.8423,
+      "value_usd": 26149.16,
+      "post_shares": 813776.0,
+      "prior_shares_est": 804576.0,
+      "position_increase_pct": 1.14,
+      "new_position": false,
+      "transaction_count": 1,
+      "source_url": "https://xoomar.com/markets/insiders/lnd",
+      "sec_url": "https://xoomar.com/markets/insiders/lnd",
+      "source_rule": "Xoomar SEC-derived Form 4: txCode=P and isOpenMarket=true",
+      "discovery_source": "Xoomar",
+      "freshness_basis": "transaction_date_proxy",
+      "possible_private_placement": false,
+      "market": {
+        "price": 2.77,
+        "sma20": 2.8315,
+        "sma50": 3.068,
+        "atr14_pct": 3.56,
+        "avg_dollar_volume_20d": 188478.04,
+        "volume_ratio_20d": 0.26,
+        "trend": "bearish",
+        "technical_confirmation": "unconfirmed",
+        "market_cap": 275934813.99,
+        "name": "Brasilagro Brazilian Agric Real",
+        "spread_pct": 12.274,
+        "short_float_pct": 0.12
+      },
+      "conviction": {
+        "score": 27,
+        "data_completeness_pct": 95,
+        "components": {
+          "insider_role": {
+            "points": 8,
+            "max": 12
+          },
+          "purchase_value": {
+            "points": 1,
+            "max": 15
+          },
+          "position_increase": {
+            "points": 2,
+            "max": 12
+          },
+          "cluster_buying": {
+            "points": 0,
+            "max": 14
+          },
+          "filing_freshness": {
+            "points": 6,
+            "max": 10,
+            "proxy": true
+          },
+          "market_cap": {
+            "points": 7,
+            "max": 7
+          },
+          "dollar_volume": {
+            "points": 0,
+            "max": 8
+          },
+          "spread": {
+            "points": 0,
+            "max": 5
+          },
+          "short_interest": {
+            "points": 3,
+            "max": 5
+          },
+          "trend": {
+            "points": 0,
+            "max": 6
+          },
+          "technical_confirmation": {
+            "points": 0,
+            "max": 6
+          }
+        },
+        "freshness_hours": 95.2,
+        "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
+        "cluster_insiders_10d": 1,
+        "management_cluster_10d": 1,
+        "cluster_value_10d": 106864.69,
+        "risk_status": "BLOCK",
+        "risk_flags": [
+          "20g dolar hacmi $0.5M altında",
+          "Spread %2.5 üzerinde"
+        ],
+        "price_vs_insider_pct": -2.54,
+        "verdict": "RİSKLİ / ELE"
       }
     },
     {
@@ -7492,7 +7408,7 @@
         "sma20": 5.354,
         "sma50": 5.7378,
         "atr14_pct": 4.19,
-        "avg_dollar_volume_20d": 27563.19,
+        "avg_dollar_volume_20d": 27565.43,
         "volume_ratio_20d": 1.32,
         "trend": "neutral",
         "technical_confirmation": "watch",
@@ -7551,7 +7467,7 @@
             "max": 6
           }
         },
-        "freshness_hours": 66.3,
+        "freshness_hours": 71.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 1,
         "management_cluster_10d": 1,
@@ -7563,6 +7479,97 @@
         ],
         "price_vs_insider_pct": 16.49,
         "verdict": "RİSKLİ / ELE"
+      }
+    },
+    {
+      "id": "xoomar:OWLS|WANG HSIANG CHIH|2026-12-21|10000.0000|0.5211",
+      "source_key": "OWLS|WANG HSIANG CHIH|2026-12-21|10000.0000|0.5211",
+      "accession": null,
+      "ticker": "OWLS",
+      "issuer": "OWLS",
+      "issuer_cik": null,
+      "insider": "WANG HSIANG CHIH",
+      "insider_cik": "WANG HSIANG CHIH",
+      "role": "Director",
+      "officer_title": "Director",
+      "role_points": 8,
+      "is_entity": false,
+      "transaction_date": "2026-12-21",
+      "filed_at": null,
+      "shares": 10000.0,
+      "avg_price": 0.5211,
+      "value_usd": 5211.0,
+      "post_shares": 252500.0,
+      "prior_shares_est": 242500.0,
+      "position_increase_pct": 4.12,
+      "new_position": false,
+      "transaction_count": 1,
+      "source_url": "https://xoomar.com/markets/insiders/owls",
+      "sec_url": "https://xoomar.com/markets/insiders/owls",
+      "source_rule": "Xoomar SEC-derived Form 4: txCode=P and isOpenMarket=true",
+      "discovery_source": "Xoomar",
+      "freshness_basis": "transaction_date_proxy",
+      "possible_private_placement": false,
+      "market": {},
+      "conviction": {
+        "score": 27,
+        "data_completeness_pct": 58,
+        "components": {
+          "insider_role": {
+            "points": 8,
+            "max": 12
+          },
+          "purchase_value": {
+            "points": 1,
+            "max": 15
+          },
+          "position_increase": {
+            "points": 2,
+            "max": 12
+          },
+          "cluster_buying": {
+            "points": 0,
+            "max": 14
+          },
+          "filing_freshness": {
+            "points": 6,
+            "max": 10,
+            "proxy": true
+          },
+          "market_cap": {
+            "points": null,
+            "max": 7
+          },
+          "dollar_volume": {
+            "points": null,
+            "max": 8
+          },
+          "spread": {
+            "points": null,
+            "max": 5
+          },
+          "short_interest": {
+            "points": null,
+            "max": 5
+          },
+          "trend": {
+            "points": null,
+            "max": 6
+          },
+          "technical_confirmation": {
+            "points": null,
+            "max": 6
+          }
+        },
+        "freshness_hours": 95.2,
+        "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
+        "cluster_insiders_10d": 1,
+        "management_cluster_10d": 1,
+        "cluster_value_10d": 5211.0,
+        "risk_status": "PASS",
+        "risk_flags": [],
+        "price_vs_insider_pct": null,
+        "verdict": "DÜŞÜK ÖNCELİK"
       }
     },
     {
@@ -7599,7 +7606,7 @@
         "sma20": 5.354,
         "sma50": 5.7378,
         "atr14_pct": 4.19,
-        "avg_dollar_volume_20d": 27563.19,
+        "avg_dollar_volume_20d": 27565.43,
         "volume_ratio_20d": 1.32,
         "trend": "neutral",
         "technical_confirmation": "watch",
@@ -7658,7 +7665,7 @@
             "max": 6
           }
         },
-        "freshness_hours": 90.3,
+        "freshness_hours": 95.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 1,
         "management_cluster_10d": 1,
@@ -7752,193 +7759,11 @@
             "max": 6
           }
         },
-        "freshness_hours": 90.3,
+        "freshness_hours": 95.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 1,
         "management_cluster_10d": 0,
         "cluster_value_10d": 92740.14,
-        "risk_status": "PASS",
-        "risk_flags": [],
-        "price_vs_insider_pct": null,
-        "verdict": "DÜŞÜK ÖNCELİK"
-      }
-    },
-    {
-      "id": "xoomar:GAIA|CARSON, LLC|2026-12-22|72905.0000|1.2497",
-      "source_key": "GAIA|CARSON, LLC|2026-12-22|72905.0000|1.2497",
-      "accession": null,
-      "ticker": "GAIA",
-      "issuer": "GAIA",
-      "issuer_cik": null,
-      "insider": "Carson, LLC",
-      "insider_cik": "Carson, LLC",
-      "role": "Entity / beneficial owner",
-      "officer_title": "10% owner",
-      "role_points": 3,
-      "is_entity": true,
-      "transaction_date": "2026-12-22",
-      "filed_at": null,
-      "shares": 72905.0,
-      "avg_price": 1.2497,
-      "value_usd": 91109.38,
-      "post_shares": null,
-      "prior_shares_est": null,
-      "position_increase_pct": null,
-      "new_position": false,
-      "transaction_count": 1,
-      "source_url": "https://xoomar.com/markets/insiders/gaia",
-      "sec_url": "https://xoomar.com/markets/insiders/gaia",
-      "source_rule": "Xoomar SEC-derived Form 4: txCode=P and isOpenMarket=true",
-      "discovery_source": "Xoomar",
-      "freshness_basis": "transaction_date_proxy",
-      "possible_private_placement": false,
-      "market": {},
-      "conviction": {
-        "score": 25,
-        "data_completeness_pct": 46,
-        "components": {
-          "insider_role": {
-            "points": 3,
-            "max": 12
-          },
-          "purchase_value": {
-            "points": 4,
-            "max": 15
-          },
-          "position_increase": {
-            "points": null,
-            "max": 12
-          },
-          "cluster_buying": {
-            "points": 0,
-            "max": 14
-          },
-          "filing_freshness": {
-            "points": 6,
-            "max": 10,
-            "proxy": true
-          },
-          "market_cap": {
-            "points": null,
-            "max": 7
-          },
-          "dollar_volume": {
-            "points": null,
-            "max": 8
-          },
-          "spread": {
-            "points": null,
-            "max": 5
-          },
-          "short_interest": {
-            "points": null,
-            "max": 5
-          },
-          "trend": {
-            "points": null,
-            "max": 6
-          },
-          "technical_confirmation": {
-            "points": null,
-            "max": 6
-          }
-        },
-        "freshness_hours": 66.3,
-        "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
-        "cluster_insiders_10d": 1,
-        "management_cluster_10d": 0,
-        "cluster_value_10d": 182218.76,
-        "risk_status": "PASS",
-        "risk_flags": [],
-        "price_vs_insider_pct": null,
-        "verdict": "DÜŞÜK ÖNCELİK"
-      }
-    },
-    {
-      "id": "xoomar:GAIA|CARSON, LLC|2026-12-22|72905.0000|1.2497",
-      "source_key": "GAIA|CARSON, LLC|2026-12-22|72905.0000|1.2497",
-      "accession": null,
-      "ticker": "GAIA",
-      "issuer": "GAIA",
-      "issuer_cik": null,
-      "insider": "Carson, LLC",
-      "insider_cik": "Carson, LLC",
-      "role": "Entity / beneficial owner",
-      "officer_title": "10% owner",
-      "role_points": 3,
-      "is_entity": true,
-      "transaction_date": "2026-12-22",
-      "filed_at": null,
-      "shares": 72905.0,
-      "avg_price": 1.2497,
-      "value_usd": 91109.38,
-      "post_shares": null,
-      "prior_shares_est": null,
-      "position_increase_pct": null,
-      "new_position": false,
-      "transaction_count": 1,
-      "source_url": "https://xoomar.com/markets/insiders/gaia",
-      "sec_url": "https://xoomar.com/markets/insiders/gaia",
-      "source_rule": "Xoomar SEC-derived Form 4: txCode=P and isOpenMarket=true",
-      "discovery_source": "Xoomar",
-      "freshness_basis": "transaction_date_proxy",
-      "possible_private_placement": false,
-      "market": {},
-      "conviction": {
-        "score": 25,
-        "data_completeness_pct": 46,
-        "components": {
-          "insider_role": {
-            "points": 3,
-            "max": 12
-          },
-          "purchase_value": {
-            "points": 4,
-            "max": 15
-          },
-          "position_increase": {
-            "points": null,
-            "max": 12
-          },
-          "cluster_buying": {
-            "points": 0,
-            "max": 14
-          },
-          "filing_freshness": {
-            "points": 6,
-            "max": 10,
-            "proxy": true
-          },
-          "market_cap": {
-            "points": null,
-            "max": 7
-          },
-          "dollar_volume": {
-            "points": null,
-            "max": 8
-          },
-          "spread": {
-            "points": null,
-            "max": 5
-          },
-          "short_interest": {
-            "points": null,
-            "max": 5
-          },
-          "trend": {
-            "points": null,
-            "max": 6
-          },
-          "technical_confirmation": {
-            "points": null,
-            "max": 6
-          }
-        },
-        "freshness_hours": 66.3,
-        "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
-        "cluster_insiders_10d": 1,
-        "management_cluster_10d": 0,
-        "cluster_value_10d": 182218.76,
         "risk_status": "PASS",
         "risk_flags": [],
         "price_vs_insider_pct": null,
@@ -8025,7 +7850,7 @@
             "max": 6
           }
         },
-        "freshness_hours": 66.3,
+        "freshness_hours": 71.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 1,
         "management_cluster_10d": 0,
@@ -8116,7 +7941,7 @@
             "max": 6
           }
         },
-        "freshness_hours": 66.3,
+        "freshness_hours": 71.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 1,
         "management_cluster_10d": 0,
@@ -8207,7 +8032,7 @@
             "max": 6
           }
         },
-        "freshness_hours": 90.3,
+        "freshness_hours": 95.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 1,
         "management_cluster_10d": 0,
@@ -8298,11 +8123,193 @@
             "max": 6
           }
         },
-        "freshness_hours": 66.3,
+        "freshness_hours": 71.2,
         "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
         "cluster_insiders_10d": 1,
         "management_cluster_10d": 0,
         "cluster_value_10d": 52800.39,
+        "risk_status": "PASS",
+        "risk_flags": [],
+        "price_vs_insider_pct": null,
+        "verdict": "DÜŞÜK ÖNCELİK"
+      }
+    },
+    {
+      "id": "xoomar:GAIA|CARSON, LLC|2026-12-22|72905.0000|1.2497",
+      "source_key": "GAIA|CARSON, LLC|2026-12-22|72905.0000|1.2497",
+      "accession": null,
+      "ticker": "GAIA",
+      "issuer": "GAIA",
+      "issuer_cik": null,
+      "insider": "Carson, LLC",
+      "insider_cik": "Carson, LLC",
+      "role": "Entity / beneficial owner",
+      "officer_title": "10% owner",
+      "role_points": 3,
+      "is_entity": true,
+      "transaction_date": "2026-12-22",
+      "filed_at": null,
+      "shares": 72905.0,
+      "avg_price": 1.2497,
+      "value_usd": 91109.38,
+      "post_shares": 2324633.0,
+      "prior_shares_est": 2251728.0,
+      "position_increase_pct": 3.24,
+      "new_position": false,
+      "transaction_count": 1,
+      "source_url": "https://xoomar.com/markets/insiders/gaia",
+      "sec_url": "https://xoomar.com/markets/insiders/gaia",
+      "source_rule": "Xoomar SEC-derived Form 4: txCode=P and isOpenMarket=true",
+      "discovery_source": "Xoomar",
+      "freshness_basis": "transaction_date_proxy",
+      "possible_private_placement": false,
+      "market": {},
+      "conviction": {
+        "score": 24,
+        "data_completeness_pct": 58,
+        "components": {
+          "insider_role": {
+            "points": 3,
+            "max": 12
+          },
+          "purchase_value": {
+            "points": 4,
+            "max": 15
+          },
+          "position_increase": {
+            "points": 2,
+            "max": 12
+          },
+          "cluster_buying": {
+            "points": 0,
+            "max": 14
+          },
+          "filing_freshness": {
+            "points": 6,
+            "max": 10,
+            "proxy": true
+          },
+          "market_cap": {
+            "points": null,
+            "max": 7
+          },
+          "dollar_volume": {
+            "points": null,
+            "max": 8
+          },
+          "spread": {
+            "points": null,
+            "max": 5
+          },
+          "short_interest": {
+            "points": null,
+            "max": 5
+          },
+          "trend": {
+            "points": null,
+            "max": 6
+          },
+          "technical_confirmation": {
+            "points": null,
+            "max": 6
+          }
+        },
+        "freshness_hours": 71.2,
+        "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
+        "cluster_insiders_10d": 1,
+        "management_cluster_10d": 0,
+        "cluster_value_10d": 182218.76,
+        "risk_status": "PASS",
+        "risk_flags": [],
+        "price_vs_insider_pct": null,
+        "verdict": "DÜŞÜK ÖNCELİK"
+      }
+    },
+    {
+      "id": "xoomar:GAIA|CARSON, LLC|2026-12-22|72905.0000|1.2497",
+      "source_key": "GAIA|CARSON, LLC|2026-12-22|72905.0000|1.2497",
+      "accession": null,
+      "ticker": "GAIA",
+      "issuer": "GAIA",
+      "issuer_cik": null,
+      "insider": "Carson, LLC",
+      "insider_cik": "Carson, LLC",
+      "role": "Entity / beneficial owner",
+      "officer_title": "10% owner",
+      "role_points": 3,
+      "is_entity": true,
+      "transaction_date": "2026-12-22",
+      "filed_at": null,
+      "shares": 72905.0,
+      "avg_price": 1.2497,
+      "value_usd": 91109.38,
+      "post_shares": 2324633.0,
+      "prior_shares_est": 2251728.0,
+      "position_increase_pct": 3.24,
+      "new_position": false,
+      "transaction_count": 1,
+      "source_url": "https://xoomar.com/markets/insiders/gaia",
+      "sec_url": "https://xoomar.com/markets/insiders/gaia",
+      "source_rule": "Xoomar SEC-derived Form 4: txCode=P and isOpenMarket=true",
+      "discovery_source": "Xoomar",
+      "freshness_basis": "transaction_date_proxy",
+      "possible_private_placement": false,
+      "market": {},
+      "conviction": {
+        "score": 24,
+        "data_completeness_pct": 58,
+        "components": {
+          "insider_role": {
+            "points": 3,
+            "max": 12
+          },
+          "purchase_value": {
+            "points": 4,
+            "max": 15
+          },
+          "position_increase": {
+            "points": 2,
+            "max": 12
+          },
+          "cluster_buying": {
+            "points": 0,
+            "max": 14
+          },
+          "filing_freshness": {
+            "points": 6,
+            "max": 10,
+            "proxy": true
+          },
+          "market_cap": {
+            "points": null,
+            "max": 7
+          },
+          "dollar_volume": {
+            "points": null,
+            "max": 8
+          },
+          "spread": {
+            "points": null,
+            "max": 5
+          },
+          "short_interest": {
+            "points": null,
+            "max": 5
+          },
+          "trend": {
+            "points": null,
+            "max": 6
+          },
+          "technical_confirmation": {
+            "points": null,
+            "max": 6
+          }
+        },
+        "freshness_hours": 71.2,
+        "freshness_label": "İşlem tarihi yaşı (SEC filing zamanı mevcut değil)",
+        "cluster_insiders_10d": 1,
+        "management_cluster_10d": 0,
+        "cluster_value_10d": 182218.76,
         "risk_status": "PASS",
         "risk_flags": [],
         "price_vs_insider_pct": null,
